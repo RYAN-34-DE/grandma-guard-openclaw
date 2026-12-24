@@ -72,6 +72,6 @@ Testing also turned up some findings about OpenShell itself. I'm holding the det
 
 The idea is mine and I ran the project from start to finish. I used AI tools for much of the coding and the tests.
 
-The guard started from NVIDIA's content-guard example (Apache-2.0). It is built on [OpenClaw](https://github.com/openclaw/openclaw) and [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell). Phone alerts use [ntfy](https://ntfy.sh) by Philipp C. Heckel. Pictures are read with Tesseract, ZBar and Poppler. Where the test messages come from is in [data/SOURCES.md](data/SOURCES.md), and the license is in [LICENSE](LICENSE).
+The guard started from NVIDIA's content-guard example (Apache-2.0). It is built on [OpenClaw](https://github.com/openclaw/openclaw) and [NVIDIA OpenShell](https://github.com/NVIDIA/OpenShell). Pictures are read with Tesseract, ZBar and Poppler. Where the test messages come from is in [data/SOURCES.md](data/SOURCES.md), and the license is in [LICENSE](LICENSE).
 
 Made for the DEV OpenClaw Challenge, Round 2.
