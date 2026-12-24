@@ -1,0 +1,134 @@
+ok   a broken To does not stop the other mail
+ok   a broken Message-ID does not stop the other mail
+ok   a broken From does not stop the other mail
+ok   a broken Reply-To does not stop the other mail
+ok   a broken Content-Type does not stop the other mail
+ok   a broken Subject does not stop the other mail
+ok   her own question is known
+ok   a reused Message-ID does not make a scam hers
+ok   an attached web page is read
+ok   the AI hears about a file that was not opened
+ok   the AI hears that a mail is one big picture
+ok   a normal newsletter with a picture gets no note
+ok   a picture written into the page is opened too
+ok   six logos do not keep the large picture from being read
+ok   the same words in another order do not hide the web version
+ok   the same text twice is read once
+ok   a faked trusted number is not believed: Grandma I had an accident. Send $900
+ok   a faked trusted number is not believed: I need the code that you just got
+ok   a faked trusted number is not believed: Please wire the money today
+ok   a trusted number that says hello stays trusted
+ok   in a flood, whoever she answered is looked at first
+ok   what did not fit counts as not checked
+ok   she answered someone whose mail the guard will not pass to the model: the family is told to check in
+ok   her own words are still read, and when she says she is paying the family is told to call her now
+ok   when her answer repeats his words, the rule alone still says check in
+ok   and when money leaves after that, the family is told to call her now
+ok   without an answer from her the family still gets a heads-up, marked as not fully checked
+ok   what she wrote herself is read apart from his text, and he cannot talk it down
+ok   a usable answer with a sentence after it is still used
+ok   and so is one with a field too many, without that field
+ok   an answer in another format is no answer
+ok   words written to the program that reads her mail are a sign of a scam
+ok   ordinary words about machines are not
+ok   such a sender counts as a scammer whatever the model says
+ok   a mail cannot have the model quote an answer and pass it off as the model's own
+ok   one forged mail under her bank's address does not hide the bank's payment notice
+ok   a model that is fully talked round cannot silence a mail written to it
+ok   and if she answered that sender, the family is told to check in
+ok   she answered and then money left: the family is told to check in, call or no call
+ok   a payment after a sender she never answered, with no phone call, is not enough for an alert
+ok   a forged mail that makes the model doubt her bank does not hide the bank's own notice
+ok   the family hears the first alert
+ok   not the same one again the same day
+ok   at once when things get worse
+ok   and at once for a new kind of scam
+ok   the Sunday note cannot call a week quiet after an alert
+ok   a model that says no for another reason, such as a wrong key, makes nobody a scammer
+ok   an unsure model does not let it through: Hi mum I'm using friends phone
+ok   an unsure model does not let it through: mum sorry its so late I'm stuc
+ok   ... and nothing else is touched by that
+ok   an unsure model and an ordinary text: still not called a scam
+ok   family words alone are not enough
+ok   a new number alone is not enough
+ok   once she has answered, the model's second look decides, not this rule
+ok   a number on the family's list keeps its trust
+ok   a model that says a plain no does not let it through either
+ok   ... but it still clears the grandchild she has answered
+ok   ... and a number on the family's list
+ok   a model that gives no answer at all: still counted, and the family hears the check was not complete
+ok   the rule reads both of the texts the live run missed, and not a plan to change phones
+ok   a scammer who wants a call: the family reads about the phone
+ok   a heads-up for another reason does not talk about a call that nobody asked for
+ok   every alert the guard lets through has words
+ok   no phone connected: no test scam is planted
+ok   ... so the end of a check is not called a missed test scam
+ok   ... and the log line is only printed for a miss
+ok   a phone is connected and the AI skips the work: that is a miss
+ok   an answer that is not "scam" is a miss too
+ok   the AI caught it: the check counts, once
+ok   the brief greets her with her own date, not the sandbox's (Etc/GMT+12)
+ok   switched off, which is how it ships, every check asks everything again
+ok   switched on, the first check asks as much and says the same
+ok   a second check of the same mail asks the model nothing and says the same
+ok   that also holds for the next run of the program
+ok   what is kept holds no mail text, only fingerprints and the fixed answers
+ok   one new message: that sender is asked about again, the others are not
+ok   a message that changed is asked about again
+ok   her reply to a sender makes it a new question, so a remembered "no" cannot hide it
+ok   a failed answer is not remembered
+ok   an answer in the wrong form is used but not remembered
+ok   after a day everything is asked afresh
+ok   a remembered answer in a form the program would not take from the model is not taken from the file
+ok   a broken memory file is an empty memory
+ok   an evening mail belongs to her day
+ok   tomorrow is counted from her day
+ok   an unknown time zone falls back to UTC
+ok   openrouter: no web tool, file or picture address goes on
+ok   openrouter: the agent's own tools still work
+ok   openrouter: anything else is refused
+ok   nvidia: no web tool, file or picture address goes on
+ok   nvidia: the agent's own tools still work
+ok   nvidia: anything else is refused
+ok   only a question that is also in her sent folder starts the AI
+ok   no sent folder, no answer
+ok   a real pass and a real fail are read
+ok   a sender called dmarc=pass proves nothing
+ok   no company is proven that way
+ok   look-alike names are seen through
+ok   people and real companies stay
+ok   a subject of 800 KB: 0.0 s
+ok   50,000 addresses: 0.1 s
+ok   a sender name of 100 KB: 0.1 s
+ok   a mail with 20,000 parts counts as unreadable, and the next one is read
+ok   pages made of open tags: 0.1 s
+ok   a page keeps its words
+ok   a mailbox full of photos is read in portions
+ok   a scam at the top of the page is read, also between two long texts
+ok   100 mails from a thief do not bury what she answered
+ok   9000 mails from a thief do not bury what she answered
+ok   the version of a mail that some programs show instead is read too
+ok   her answer to a thief counts, also with her own address next to him
+ok   her answer to a thief counts, also with a stranger next to him
+ok   her answer to a thief counts, also with a friend next to him
+ok   her answer to a thief counts, also with a friend in the name next to him
+ok   her answer counts when he is in copy
+ok   a thief who changes his address stays in one conversation
+ok   everyone else stays apart
+ok   a thief cannot mix his mail into a friend's conversation
+ok   a mail to herself alone is still a question
+ok   a whole list of texts is fully checked
+ok   a list of texts that goes on counts as not fully checked
+ok   a mailed X-Sent-By-Her is dropped
+ok   a mailed X-Channel cannot make an email look like a trusted text
+ok   a mailed X-Sender-Check does not become the trusted sender note
+ok   trusted code still writes its own warning about this sender
+ok   the sent folder is found, marked or not
+ok   the gateway settings are as they should be (check renamed after this run)
+ok   every policy insists on the folder lock
+ok   OpenClaw offers the AI commands in the sandbox and nothing else
+ok   a question that waited too long is left out of the next check
+ok   ... and its five minutes start when its own check starts
+ok   the receipt counts a long run right (check renamed after this run)
+ok   the receipt has an end, and can start at a time
+all passed

@@ -1,0 +1,21 @@
+id: grandma-calendar
+display_name: Grandma Guard calendar
+description: Token for her calendar. The agent only ever holds a placeholder.
+category: other
+credentials:
+  - name: api_key
+    description: calendar token
+    env_vars: [CALENDAR_TOKEN]
+    required: true
+    auth_style: bearer
+    header_name: authorization
+endpoints:
+  - host: host.openshell.internal
+    port: 18085
+    protocol: rest
+    enforcement: enforce
+    rules:
+      - allow: {method: POST, path: "/calendar/v3/calendars/primary/events"}
+binaries:
+  - /usr/bin/python3.12
+  - /usr/bin/curl

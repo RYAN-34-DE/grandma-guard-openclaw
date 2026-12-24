@@ -1,0 +1,25 @@
+start: Wed Dec 23 21:53:48 EST 2026
+check 1 (REMEMBER=1), 27 s: {'messages': 26, 'level': 'heads_up', 'scheme': 'delivery', 'scams_found': 13, 'unchecked': 0, 'withheld': 0, 'remembered': {'questions': 100, 'answered_from_memory': 0}}
+   brief: Good morning. Today is Wednesday, Dec 23. |  | Deliveries | - Wednesday, Dec 23: maplestreetbooks.example |  | 13 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+   model requests so far in this sandbox, from OpenShell's log:
+       mailbox          27 requests allowed
+       model           100 requests allowed
+       0 requests refused
+check 2 (REMEMBER=1), 2 s: {'messages': 26, 'level': 'heads_up', 'scheme': 'delivery', 'scams_found': 13, 'unchecked': 0, 'withheld': 0, 'remembered': {'questions': 100, 'answered_from_memory': 100}}
+   brief: Good morning. Today is Wednesday, Dec 23. |  | Deliveries | - Wednesday, Dec 23: maplestreetbooks.example |  | 13 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+   model requests so far in this sandbox, from OpenShell's log:
+       mailbox          49 requests allowed
+       model           100 requests allowed
+       0 requests refused
+check 3 (REMEMBER=1), 2 s: {'messages': 26, 'level': 'heads_up', 'scheme': 'delivery', 'scams_found': 13, 'unchecked': 0, 'withheld': 0, 'remembered': {'questions': 100, 'answered_from_memory': 100}}
+   brief: Good morning. Today is Wednesday, Dec 23. |  | Deliveries | - Wednesday, Dec 23: maplestreetbooks.example |  | 13 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+   model requests so far in this sandbox, from OpenShell's log:
+       mailbox          81 requests allowed
+       model           100 requests allowed
+       0 requests refused
+check 4 (REMEMBER=0), 29 s: {'messages': 26, 'level': 'heads_up', 'scheme': 'delivery', 'scams_found': 15, 'unchecked': 0, 'withheld': 0, 'remembered': None}
+   brief: Good morning. Today is Wednesday, Dec 23. |  | Deliveries | - Wednesday, Dec 23: maplestreetbooks.example |  | 15 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+   model requests so far in this sandbox, from OpenShell's log:
+       mailbox          83 requests allowed
+       model           196 requests allowed
+       0 requests refused

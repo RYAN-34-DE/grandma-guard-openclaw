@@ -1,0 +1,15 @@
+one full run: 0.71 cents measured. Scam check alone: about 0.47 cents (estimated, 64 of 100 calls counted from the code)
+
+A month of 30 days, in dollars. The check reads the last 30 days of mail, and the model is asked per sender.
+  senders in 30 days    today: every check asks again   if each sender were asked once a day
+                  25                             2.06                                   0.23
+                 100                             8.24                                   0.93
+                 300                            24.72                                   2.80
+                1000                            82.40                                   9.33
+
+What this leaves out and assumes:
+- Every model call is taken to cost the same. Long conversations cost more, short ones less.
+- The scam check alone was never measured live. Its share is counted from the code.
+- OpenClaw's own model calls to start each job (15 jobs a day) are not in here. They were not measured.
+- The rows above 25 senders are the measured mailbox scaled up. No mailbox of that size was run.
+- "Asked once a day" is not how the program works today.

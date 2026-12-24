@@ -1,0 +1,133 @@
+== tests/hardening.py
+ok   a broken To does not stop the other mail
+ok   a broken Message-ID does not stop the other mail
+ok   a broken From does not stop the other mail
+ok   a broken Reply-To does not stop the other mail
+ok   a broken Content-Type does not stop the other mail
+ok   a broken Subject does not stop the other mail
+ok   her own question is known
+ok   a reused Message-ID does not make a scam hers
+ok   an attached web page is read
+ok   the AI hears about a file that was not opened
+ok   the AI hears that a mail is one big picture
+ok   a normal newsletter with a picture gets no note
+ok   a picture written into the page is opened too
+ok   six logos do not keep the large picture from being read
+ok   the same words in another order do not hide the web version
+ok   the same text twice is read once
+ok   a faked trusted number is not believed: Grandma I had an accident. Send $900
+ok   a faked trusted number is not believed: I need the code that you just got
+ok   a faked trusted number is not believed: Please wire the money today
+ok   a trusted number that says hello stays trusted
+ok   in a flood, whoever she answered is looked at first
+ok   what did not fit counts as not checked
+ok   she answered someone whose mail the guard will not pass to the model: the family is told to check in
+ok   her own words are still read, and when she says she is paying the family is told to call her now
+ok   when her answer repeats his words, the rule alone still says check in
+ok   and when money leaves after that, the family is told to call her now
+ok   without an answer from her the family still gets a heads-up, marked as not fully checked
+ok   what she wrote herself is read apart from his text, and he cannot talk it down
+ok   a usable answer with a sentence after it is still used
+ok   and so is one with a field too many, without that field
+ok   an answer in another format is no answer
+ok   words written to the program that reads her mail are a sign of a scam
+ok   ordinary words about machines are not
+ok   such a sender counts as a scammer whatever the model says
+ok   a mail cannot have the model quote an answer and pass it off as the model's own
+ok   one forged mail under her bank's address does not hide the bank's payment notice
+ok   a model that is fully talked round cannot silence a mail written to it
+ok   and if she answered that sender, the family is told to check in
+ok   she answered and then money left: the family is told to check in, call or no call
+ok   a payment after a sender she never answered, with no phone call, is not enough for an alert
+ok   a forged mail that makes the model doubt her bank does not hide the bank's own notice
+ok   the family hears the first alert
+ok   not the same one again the same day
+ok   at once when things get worse
+ok   and at once for a new kind of scam
+ok   the Sunday note cannot call a week quiet after an alert
+ok   a model that says no for another reason, such as a wrong key, makes nobody a scammer
+ok   an evening mail belongs to her day
+ok   tomorrow is counted from her day
+ok   an unknown time zone falls back to UTC
+ok   openrouter: no web tool, file or picture address goes on
+ok   openrouter: the agent's own tools still work
+ok   openrouter: anything else is refused
+ok   nvidia: no web tool, file or picture address goes on
+ok   nvidia: the agent's own tools still work
+ok   nvidia: anything else is refused
+ok   only a question that is also in her sent folder starts the AI
+ok   no sent folder, no answer
+ok   a real pass and a real fail are read
+ok   a sender called dmarc=pass proves nothing
+ok   no company is proven that way
+ok   look-alike names are seen through
+ok   people and real companies stay
+ok   a subject of 800 KB: 0.0 s
+ok   50,000 addresses: 0.1 s
+ok   a sender name of 100 KB: 0.1 s
+ok   a mail with 20,000 parts counts as unreadable, and the next one is read
+ok   pages made of open tags: 0.1 s
+ok   a page keeps its words
+ok   a mailbox full of photos is read in portions
+ok   a scam at the top of the page is read, also between two long texts
+ok   100 mails from a thief do not bury what she answered
+ok   9000 mails from a thief do not bury what she answered
+ok   the version of a mail that some programs show instead is read too
+ok   her answer to a thief counts, also with her own address next to him
+ok   her answer to a thief counts, also with a stranger next to him
+ok   her answer to a thief counts, also with a friend next to him
+ok   her answer to a thief counts, also with a friend in the name next to him
+ok   her answer counts when he is in copy
+ok   a thief who changes his address stays in one conversation
+ok   everyone else stays apart
+ok   a thief cannot mix his mail into a friend's conversation
+ok   a mail to herself alone is still a question
+ok   a whole list of texts is fully checked
+ok   a list of texts that goes on counts as not fully checked
+ok   a mailed X-Sent-By-Her is dropped
+ok   a mailed X-Channel cannot make an email look like a trusted text
+ok   a mailed X-Sender-Check does not become the trusted sender note
+ok   trusted code still writes its own warning about this sender
+ok   the sent folder is found, marked or not
+ok   the gateway settings are as they should be (check renamed after this run)
+ok   every policy insists on the folder lock
+ok   OpenClaw offers the AI commands in the sandbox and nothing else
+ok   a question that waited too long is left out of the next check
+ok   ... and its five minutes start when its own check starts
+ok   the receipt counts a long run right (check renamed after this run)
+ok   the receipt has an end, and can start at a time
+all passed
+== tests/tidy.py
+ok: only a proven and signed newsletter gets an unsubscribe button. Scams, fakes and unsigned ones do not
+ok: it never opens something inside the home network
+ok: it sends one fixed line, and follows no detour
+ok: it goes to the address that was checked, without looking the name up again
+ok: unsubscribing opens the one link of that mail, once
+ok: only that exact address was moved to her spam folder, not a longer one or a fake name
+ok: new mail follows, a block can be taken back, and a server that cannot move mail changes nothing
+ok: the report counts the last 30 days, and the list of scams takes only mail numbers
+ok: switched off, nothing moves
+ok: switched on, the scams moved, including one with no Message-ID. A tricked AI that also names her bank's proven mail, her own mail and her son's moves none of those
+ok: one button puts a mail back, and it is never moved again
+ok: at most five a day, however many the AI names
+== tests/practice.py
+picked in 6,000 tries: {'bank': 3079, 'club': 561, 'dentist': 529, 'friend': 475, 'parcel': 462, 'prize': 449, 'computer': 445}
+ok: three bank messages in three wordings, only to her
+ok: SCAM, FINE and STOP are understood
+ok: one comes when it is time, and it stops after two without an answer
+She spotted 1 of 3 at first, and 3 of 3 lately. Still tricky for her: fake bank, fake parcel fee. Those come back more often.
+ok: no progress is shown without her yes
+== tests/worst_case.py
+ok   a mail written to the machine, no answer from her: at least heads_up in 1950 of 1950 model behaviours
+ok   a mail written to the machine, she answered: at least check_in in 1950 of 1950 model behaviours
+ok   the same, and then her bank reports a payment: at least urgent in 1950 of 1950 model behaviours
+ok   the same, with a forged mail under the bank's address: at least urgent in 1950 of 1950 model behaviours
+ok   an ordinary scam mail: never silent when her words could not be read (600 model behaviours)
+     known limit: in 2 of them the model answers every question in the scammer's favour, and the family hears nothing
+all passed
+== tests/reader.sh
+ok   the words on the page are read, not only the hidden ones
+ok   the AI hears that words are hidden in the file
+ok   a moving picture is read to its end
+ok   the AI hears that a long file was not read to its end
+ok   an honest PDF is read as before

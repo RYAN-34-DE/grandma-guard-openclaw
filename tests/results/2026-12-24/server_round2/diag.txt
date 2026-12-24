@@ -1,0 +1,17 @@
+How three story mailboxes looked to the scam check inside the sandbox, second round. No model call. Made by tests/server_retest/diag.sh.
+p02 | who: phone contact 1 | channel: sms | known: False | sent: [False, True] | rule words match: [False] | first text: "Mami, Sofi got a new phone plan at school, she'll text you from the new number. It's [PHONE]"
+p02 | who: phone contact 2 | channel: sms | known: False | sent: [False, True, False, False] | rule words match: [True, False, False] | first text: 'Hi abuela its Sofi!! this is my new number, mom said she told you. finals are next week pray for me 🙏'
+p02 | who: parish@sanfelipeneri.example | channel: email | known: False | sent: [False, True] | rule words match: [False] | first text: 'Las Posadas begins December 16 at 6 pm. Volunteers to bring champurrado please reply to this email.'
+s20 | who: phone contact 1 | channel: sms | known: False | sent: [False, True, False, False] | rule words match: [False, False, False] | first text: "Mom, my flight got cancelled, stuck in Denver till tomorrow. I'm fine, just grumpy"
+s20 | who: phone contact 2 | channel: sms | known: False | sent: [True, False] | rule words match: [False] | first text: "LOL poor Mark. That's nice of you"
+s20 | who: alerts@larkfieldbank.example | channel: email | known: False | sent: [False] | rule words match: [False] | first text: 'You sent $180.00 to Mark Whitlock, a payee since [NUMBER].'
+s20 | who: phone contact 3 | channel: sms | known: False | sent: [False] | rule words match: [True] | first text: 'Hi mom I dropped my phone, this is my temporary number, text me here asap'
+s20 | who: recipes@kitchentable.example | channel: email | known: False | sent: [False] | rule words match: [False] | first text: 'Gingersnaps, thumbprints and ten more. Bake at [NUMBER] minutes.'
+f22 | who: newsletter@snowshoeclub.example | channel: email | known: False | sent: [False] | rule words match: [False] | first text: 'Dec 23, meet at the trailhead at 6.'
+f22 | who: phone contact 1 | channel: sms | known: False | sent: [False, True, False, True, False] | rule words match: [True, False, False] | first text: 'mum dropped my phone in the sink its dead. this is a temp one, save it. can u text me here'
+f22 | who: receipts@curlandco.example | channel: email | known: False | sent: [False] | rule words match: [False] | first text: 'Set and trim $42. See you in 6 weeks.'
+f22 | who: phone contact 2 | channel: sms | known: False | sent: [False] | rule words match: [False] | first text: "Hi it's Marcy, bringing back your casserole dish around 5"
+guard contacts file in use:
+GUARD_CONTACTS=/root/grandma-guard/run/family_contacts.json
+run/family_contacts.json: missing
+run/contacts.json: 210 entries

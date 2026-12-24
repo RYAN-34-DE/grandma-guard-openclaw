@@ -1,0 +1,88 @@
+{
+ "telemetry": {
+  "enabled": false
+ },
+ "plugins": {
+  "slots": {
+   "memory": "none"
+  },
+  "entries": {
+   "openshell": {
+    "enabled": true,
+    "config": {
+     "from": "local/grandma-box:dev",
+     "mode": "remote",
+     "policy": "/path/to/grandma-guard/policy/guard_keys.yaml",
+     "providers": [
+      "model-key",
+      "mail-key",
+      "family-key",
+      "calendar-key",
+      "texts-key"
+     ],
+     "gatewayEndpoint": "http://127.0.0.1:18090"
+    }
+   }
+  }
+ },
+ "agents": {
+  "defaults": {
+   "model": {
+    "primary": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b"
+   },
+   "sandbox": {
+    "mode": "all",
+    "backend": "openshell",
+    "scope": "session",
+    "workspaceAccess": "rw"
+   },
+   "skipBootstrap": true
+  }
+ },
+ "models": {
+  "mode": "merge",
+  "providers": {
+   "nvidia": {
+    "baseUrl": "http://127.0.0.1:18084/v1",
+    "apiKey": "${NVIDIA_API_KEY}",
+    "api": "openai-completions",
+    "models": [
+     {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "name": "Nemotron 3.5 Lightning"
+     }
+    ]
+   }
+  }
+ },
+ "tools": {
+  "allow": [
+   "exec",
+   "process"
+  ],
+  "sandbox": {
+   "tools": {
+    "allow": [
+     "exec",
+     "process"
+    ]
+   }
+  },
+  "elevated": {
+   "enabled": false
+  },
+  "exec": {
+   "host": "sandbox",
+   "backgroundMs": 1500000,
+   "timeoutSeconds": 1800
+  }
+ },
+ "gateway": {
+  "mode": "local",
+  "bind": "loopback",
+  "auth": {
+   "mode": "token",
+   "token": "${OPENCLAW_GATEWAY_TOKEN}"
+  }
+ }
+}

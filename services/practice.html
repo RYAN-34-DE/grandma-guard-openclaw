@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spot the scam</title>
+<style>
+*{box-sizing:border-box}body{font:21px/1.5 system-ui,sans-serif;color:#1d2433;background:#fff;margin:0}main{max-width:660px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 8px}h2{font-size:26px;line-height:1.25;margin:0 0 8px}h1:focus,h2:focus{outline:0}p{margin:10px 0}.small{font-size:18px;color:#4a5468}
+.msg{border:2px solid #7a8496;border-radius:10px;padding:16px 20px;margin:18px 0;overflow-wrap:anywhere}.msg p:first-child{margin-top:0;font-size:18px;color:#4a5468}
+button{font:inherit;font-weight:700;min-height:60px;padding:12px 24px;border:2px solid #8d1524;border-radius:8px;background:#8d1524;color:#fff;cursor:pointer}
+button.b{background:#fff;color:#8d1524}button:focus-visible{outline:4px solid #f0a500;outline-offset:2px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.why{background:#f3f5f9;border-radius:10px;padding:16px 20px;margin:18px 0}li{margin:8px 0}
+</style></head><body><main id="m"></main><script>
+// Practice only: every message, name and number here is made up. Nothing is sent, saved or scored for anyone else to see.
+const ALL = [
+ {how:"Text", from:"850-555-0143", text:"Hi Grandma, it's me. I dropped my phone, this is my new number. I'm in trouble and need $900 today. Please don't tell Mom.", scam:true,
+  why:"A new number, a rush, and a secret. That is how the fake grandchild scam works.", todo:"Hang on and call your grandchild on the number you already have."},
+ {how:"Email", from:"Fraud Team <help@bank-safety-desk.example>", text:"We stopped a payment of $1,240 on your account. To cancel it, reply with the 6-digit code we just sent you.", scam:true,
+  why:"A real bank never asks you to tell it a code. The code is the key to your account.", todo:"Call the number on the back of your bank card."},
+ {how:"Email", from:"Bay Dental <office@baydental.example>", text:"Reminder: your cleaning is Tuesday at 10:30. If you need to change it, call the office.", scam:false,
+  why:"You know this office, it asks for no money and no code, and there is no rush.", todo:"If you are not sure, call the office on the number you already have."},
+ {how:"Text", from:"850-555-0177", text:"Your parcel is on hold. Pay a $1.95 fee in the next 2 hours or it goes back: parcel-fee.example", scam:true,
+  why:"The fee is small on purpose. They want your card number, not $1.95.", todo:"Do not tap the link. Look up the parcel where you ordered it."},
+ {how:"Email", from:"Carol <carol@mail.example>", text:"Book club moved to Thursday at 2. I will bring the lemon cake. You owe me $4 for the coffee, no hurry!", scam:false,
+  why:"It is a friend you know, talking about something you share. Money alone does not make it a scam.", todo:"If a friend suddenly asks for a lot of money, call them first."},
+ {how:"Pop-up on the computer", from:"SECURITY WARNING", text:"Your computer is locked! Do not turn it off. Call our technicians now: 850-555-0119.", scam:true,
+  why:"Real warnings do not give you a phone number. The person who answers will ask to get into your computer.", todo:"Turn the computer off. Then call someone in your family."},
+ {how:"Text", from:"850-555-0162", text:"Hi Linda, are we still on for golf? Oh sorry, wrong number! You seem nice. I'm David. How is your day going?", scam:true,
+  why:"Many of these are not mistakes. They become a friend first, and talk about money or an investment weeks later.", todo:"You do not have to answer. Delete it."},
+ {how:"Email", from:"Your power company <billing@cityelectric.example>", text:"Your bill of $84.20 is ready. It will be paid from your bank account on the 28th, as usual. You do not need to do anything.", scam:false,
+  why:"It is a bill you expect, for a normal amount, and it asks you to do nothing.", todo:"If the amount ever looks wrong, call the number on your paper bill."}];
+const m = document.getElementById("m"); let set = [], at = 0, right = 0, fooled = [];
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+const button = (text, cls, f) => { const b = el("button", text, cls); b.addEventListener("click", f); return b; };
+const show = (...xs) => { m.replaceChildren(...xs); const h = m.querySelector("h1,h2"); h.tabIndex = -1; h.focus(); scrollTo(0, 0); };
+function card(q) { const d = el("div", "", "msg"); d.append(el("p", `${q.how} from ${q.from}`), el("p", q.text)); return d; }
+function start() {
+  set = ALL.map(q => [Math.random(), q]).sort((a, b) => a[0] - b[0]).map(x => x[1]); at = right = 0; fooled = [];
+  show(el("h1", "Spot the scam"), el("p", "You will see 8 practice messages. Some are scams and some are fine. Nothing here is real, and nobody sees your answers."), el("p", "Take all the time you need."), button("Start", "", ask));
+}
+function ask() {
+  const q = set[at], two = el("div", "", "two");
+  two.append(button("It is a scam", "", () => tell(true)), button("It looks fine", "b", () => tell(false)));
+  show(el("p", `Practice message ${at + 1} of ${set.length}`, "small"), el("h2", "What do you think of this one?"), card(q), two);
+}
+function tell(said) {
+  const q = set[at], ok = said === q.scam, w = el("div", "", "why"); right += ok; if (q.scam && !ok) fooled.push(q);
+  w.append(el("p", q.why), el("p", q.todo));
+  const head = q.scam ? (ok ? "Yes, that is a scam." : "This one is a scam. It fools a lot of people.") : (ok ? "Yes, this one is fine." : "This one is fine, but checking first is never wrong.");
+  at++;
+  show(el("h2", head), card(q), w, button(at < set.length ? "Next message" : "Finish", "", at < set.length ? ask : end));
+}
+function end() {
+  const l = el("ul"); ["They are in a hurry.", "They want money, a gift card, a code or a password.", "They ask you to keep it secret."].forEach(t => l.append(el("li", t)));
+  const again = el("div");
+  if (fooled.length) {
+    again.append(el("h2", fooled.length > 1 ? "These scams got past you" : "This scam got past you"), el("p", "That happens to careful people too. You can show this page to your family and talk about it."));
+    fooled.forEach(q => { const w = el("div", "", "why"); w.append(el("p", `“${q.text}”`), el("p", q.why), el("p", q.todo)); again.append(w); });
+  }
+  show(el("h1", "Well done"), el("p", `You got ${right} of ${set.length}.`), again, el("h2", "Three signs to remember"), l, el("p", "If you see one of them, stop and call someone you trust. You are never bothering them."), button("Practice again", "b", start));
+}
+start();
+</script></body></html>

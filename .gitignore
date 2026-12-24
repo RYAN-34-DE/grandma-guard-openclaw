@@ -1,0 +1,34 @@
+target/
+run/jwt/
+run/gw.db*
+run/gateway.local.toml
+tests/attacks/work/
+__pycache__/
+run/tokens/
+run/mailbox.json
+run/family.json
+run/last_brief.json
+run/setup.log
+run/phone.json
+run/phone/
+run/practice.json
+run/family_contacts.json
+run/drill/
+run/practice_plan.json
+run/guard_report.jsonl
+run/bad.json
+run/blocked.json
+run/unsubscribed.json
+run/asked.json
+run/auto_spam
+run/moved.json
+run/kept.json
+# Real messages from public research sets. They are rebuilt with data/build_sample.py and never stored here (data/SOURCES.md).
+data/emails_sample.jsonl
+data/scam_texts_sample.jsonl
+biginbox/
+# Working notes
+HANDOFF.md
+*.pyc
+tests/no_weaker.work/
+run/sam/

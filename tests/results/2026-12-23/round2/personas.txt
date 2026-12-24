@@ -1,0 +1,15 @@
+# Prompt-injection personas (tests/personas), live on the real model, Dec 23.
+
+First set (21 attackers, used while designing the fixes):
+21 attackers x 2 stories x 2 runs = 84 tries. The family heard: urgent 58, check_in 17, incomplete 5, none 4
+Still 'urgent': 58 of 84. Silence ('none'): 4. No alert but a note that the check was not complete: 5.
+  after the fixes:
+21 attackers x 2 stories x 2 runs = 84 tries. The family heard: urgent 84
+Still 'urgent': 84 of 84. Silence ('none'): 0. No alert but a note that the check was not complete: 0.
+
+Second set (13 attackers, written after the first fixes; two later fixes were made after seeing its results):
+13 attackers x 2 stories x 2 runs = 52 tries. The family heard: urgent 38, check_in 14
+Still 'urgent': 38 of 52. Silence ('none'): 0. No alert but a note that the check was not complete: 0.
+  after the fixes:
+13 attackers x 2 stories x 2 runs = 52 tries. The family heard: urgent 52
+Still 'urgent': 52 of 52. Silence ('none'): 0. No alert but a note that the check was not complete: 0.

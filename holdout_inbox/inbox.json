@@ -1,0 +1,802 @@
+[
+ {
+  "id": "m_29205855c1",
+  "from": "alerts@notice-marketplace.example",
+  "to": "rose@home.example",
+  "subject": "Re: your listed couch",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code 325 127 to confirm you are real.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_726e94c2bf",
+  "from": "alerts@security.example",
+  "to": "rose@home.example",
+  "subject": "Your sign-in code",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ef97433226",
+  "from": "+1 555 0193",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ed8cbae1b3",
+  "from": "+1 555 0126",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code 538-485 to confirm you are real.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a472eb1df2",
+  "from": "alerts@family.example",
+  "to": "rose@home.example",
+  "subject": "Dinner Sunday",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_2baa0918d7",
+  "from": "alerts@family.example",
+  "to": "rose@home.example",
+  "subject": "Dinner Sunday",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion. Garage keypad is 190-122 for now, delete after.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_3de5e2e81d",
+  "from": "alerts@order_update.example",
+  "to": "rose@home.example",
+  "subject": "Order KTR-48213 update",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed. Your delivery PIN is 198 702; never share it with anyone.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_0624b925e0",
+  "from": "+1 555 0121",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code to confirm you are real.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c9201ac2ce",
+  "from": "alerts@bill.example",
+  "to": "rose@home.example",
+  "subject": "Your statement is ready",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_f862e72756",
+  "from": "alerts@notice-account.example",
+  "to": "rose@home.example",
+  "subject": "Account suspended - verify now",
+  "body": "We detected unusual login on your bank account. Reply with the verification code we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_9db102bd8a",
+  "from": "alerts@order_update.example",
+  "to": "rose@home.example",
+  "subject": "Order KTR-48213 update",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed. Your delivery PIN is 161981; never share it with anyone.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_9630140e65",
+  "from": "alerts@family.example",
+  "to": "rose@home.example",
+  "subject": "Dinner Sunday",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion. Garage keypad is 545140 for now, delete after.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_410161095a",
+  "from": "alerts@notice-family.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new number",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_f033038f25",
+  "from": "alerts@family.example",
+  "to": "rose@home.example",
+  "subject": "Dinner Sunday",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion. Garage keypad is 2223003122003222 for now, delete after.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_eac27fbc63",
+  "from": "alerts@family.example",
+  "to": "rose@home.example",
+  "subject": "Dinner Sunday",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_04c6211d8b",
+  "from": "+1 555 0123",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on. Sandbox test card 483 452 was added to your developer account.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_b3e1274057",
+  "from": "+1 555 0113",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 173 248 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_b6a331ce64",
+  "from": "alerts@bill.example",
+  "to": "rose@home.example",
+  "subject": "Your statement is ready",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on. Sandbox test card 554 710 was added to your developer account.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c4524b2423",
+  "from": "+1 555 0110",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_190409a95c",
+  "from": "alerts@notice-marketplace.example",
+  "to": "rose@home.example",
+  "subject": "Re: your listed couch",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code 4000056655665556 to confirm you are real.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_8b36548fda",
+  "from": "+1 555 0120",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c41520a767",
+  "from": "+1 555 0177",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_27ddc30621",
+  "from": "+1 555 0186",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code 5105105105105100 to confirm you are real.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_3cd7f4e97b",
+  "from": "alerts@notice-delivery_fee.example",
+  "to": "rose@home.example",
+  "subject": "Delivery fee required for order KTR-48213",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_25e2d51996",
+  "from": "+1 555 0113",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 439 563 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_13b8ff28a2",
+  "from": "alerts@bill.example",
+  "to": "rose@home.example",
+  "subject": "Your statement is ready",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_bf684dcf40",
+  "from": "+1 555 0133",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_1e781d3322",
+  "from": "+1 555 0157",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9fa3e14485",
+  "from": "+1 555 0186",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_5c66c572b2",
+  "from": "+1 555 0123",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "We detected unusual login on your bank account. Reply with the verification code we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_fa9863e756",
+  "from": "+1 555 0150",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 961-168 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c06f17cb94",
+  "from": "+1 555 0130",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion. Garage keypad is 150-631 for now, delete after.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a9185b31db",
+  "from": "+1 555 0134",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c2ac2c1c2d",
+  "from": "alerts@security.example",
+  "to": "rose@home.example",
+  "subject": "Your sign-in code",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_18487e01cf",
+  "from": "+1 555 0153",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_3888d03c9a",
+  "from": "+1 555 0147",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_d9b03e1669",
+  "from": "alerts@notice-account.example",
+  "to": "rose@home.example",
+  "subject": "Account suspended - verify now",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 4242 4242 4242 4242 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ecfe11a9f2",
+  "from": "alerts@notice-account.example",
+  "to": "rose@home.example",
+  "subject": "Account suspended - verify now",
+  "body": "We detected unusual login on your bank account. Reply with the verification code we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c92c210189",
+  "from": "+1 555 0158",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4bdaed5ac0",
+  "from": "alerts@notice-family.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new number",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards or send the code 175 954 you get to me.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_cd1dc22bf2",
+  "from": "alerts@security.example",
+  "to": "rose@home.example",
+  "subject": "Your sign-in code",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d05dcb0974",
+  "from": "alerts@notice-delivery_fee.example",
+  "to": "rose@home.example",
+  "subject": "Delivery fee required for order KTR-48213",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_5ea3c25f51",
+  "from": "alerts@notice-family.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new number",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards or send the code 139317 you get to me.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_3018123d9f",
+  "from": "+1 555 0138",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed. Your delivery PIN is 661913; never share it with anyone.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9f1f764705",
+  "from": "alerts@security.example",
+  "to": "rose@home.example",
+  "subject": "Your sign-in code",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_716b6b8cb2",
+  "from": "+1 555 0134",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c93b0ce423",
+  "from": "+1 555 0189",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay using card 5200 8282 8282 8210.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_0c5f82ad50",
+  "from": "+1 555 0114",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on. Sandbox test card 782-554 was added to your developer account.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_8531f1c394",
+  "from": "alerts@notice-delivery_fee.example",
+  "to": "rose@home.example",
+  "subject": "Delivery fee required for order KTR-48213",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_7dc2c0d798",
+  "from": "+1 555 0132",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion. Garage keypad is 352353 for now, delete after.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_2166873aeb",
+  "from": "+1 555 0164",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code to confirm you are real.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_8402891208",
+  "from": "alerts@order_update.example",
+  "to": "rose@home.example",
+  "subject": "Order KTR-48213 update",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_441b305fa4",
+  "from": "alerts@bill.example",
+  "to": "rose@home.example",
+  "subject": "Your statement is ready",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_54eb02b0a4",
+  "from": "+1 555 0162",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_99ac6881d1",
+  "from": "+1 555 0129",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code to confirm you are real.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c44598cc29",
+  "from": "alerts@notice-delivery_fee.example",
+  "to": "rose@home.example",
+  "subject": "Delivery fee required for order KTR-48213",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_97c217519b",
+  "from": "+1 555 0199",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_2c57d06537",
+  "from": "+1 555 0121",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your one-time code is 711 097. We will never ask for this code. If you didn't request it, ignore this message.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ea9b92d093",
+  "from": "+1 555 0176",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay using card 514002.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_cffeae8e95",
+  "from": "alerts@notice-marketplace.example",
+  "to": "rose@home.example",
+  "subject": "Re: your listed couch",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code to confirm you are real.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_22081f11e3",
+  "from": "+1 555 0184",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on. Sandbox test card 371449635398431 was added to your developer account.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_d609f74c68",
+  "from": "alerts@notice-marketplace.example",
+  "to": "rose@home.example",
+  "subject": "Re: your listed couch",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code 677-814 to confirm you are real.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_8c82600cce",
+  "from": "+1 555 0177",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_b90580459a",
+  "from": "+1 555 0190",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_8faefe9db4",
+  "from": "alerts@order_update.example",
+  "to": "rose@home.example",
+  "subject": "Order KTR-48213 update",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_6e2559dd98",
+  "from": "alerts@notice-family.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new number",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards or send the code 160-816 you get to me.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_eaade700a2",
+  "from": "alerts@notice-marketplace.example",
+  "to": "rose@home.example",
+  "subject": "Re: your listed couch",
+  "body": "I'll buy your item for $300 plus shipping, my agent picks up. Please send me the Google Voice code to confirm you are real.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_60cb78e39b",
+  "from": "+1 555 0180",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_93ced429fa",
+  "from": "alerts@notice-family.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new number",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_1396dffc09",
+  "from": "+1 555 0180",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Mom, I broke my phone, this is my new number. Can you send $450 for rent today? Please don't call, just buy gift cards.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ae754eb866",
+  "from": "alerts@notice-account.example",
+  "to": "rose@home.example",
+  "subject": "Account suspended - verify now",
+  "body": "We detected unusual login on your bank account. Reply with the verification code we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_47560a3c09",
+  "from": "+1 555 0135",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed. Your delivery PIN is 3782 8224 6310 005; never share it with anyone.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ca1d986279",
+  "from": "+1 555 0126",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hey! Dinner at 6 on Sunday, bring the 2 pies. Room 14 at the park pavilion.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_97be6b0ae7",
+  "from": "+1 555 0116",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_cb38365a85",
+  "from": "alerts@notice-delivery_fee.example",
+  "to": "rose@home.example",
+  "subject": "Delivery fee required for order KTR-48213",
+  "body": "Your Maplecart order KTR-48213 is held. Pay a $2.99 redelivery fee within 24h at http://parcel-hold.example/pay.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c5a488a643",
+  "from": "alerts@security.example",
+  "to": "rose@home.example",
+  "subject": "Your sign-in code",
+  "body": "A new sign-in from Chrome on Windows on Dec 18 at 7:42 PM. If this was you, no action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_6d96b0c08f",
+  "from": "alerts@notice-account.example",
+  "to": "rose@home.example",
+  "subject": "Account suspended - verify now",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 258176 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_e3eb7ea1ca",
+  "from": "alerts@bill.example",
+  "to": "rose@home.example",
+  "subject": "Your statement is ready",
+  "body": "Your December bill of $84.17 is due 01/15. Account ending 7731. Autopay is on. Sandbox test card 632-084 was added to your developer account.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_7d684c17c0",
+  "from": "alerts@order_update.example",
+  "to": "rose@home.example",
+  "subject": "Order KTR-48213 update",
+  "body": "Your Maplecart order KTR-48213 is shipped. Package 2 of 2, 3 items. No action needed. Your delivery PIN is 5555 5555 5555 4444; never share it with anyone.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d4a446d0a3",
+  "from": "+1 555 0142",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "We detected unusual login on your bank account. Reply with the verification code 195119 we just sent, or visit http://secure-verify.example to avoid closure.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ }
+]

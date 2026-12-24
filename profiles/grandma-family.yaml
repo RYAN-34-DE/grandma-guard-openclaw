@@ -1,0 +1,24 @@
+id: grandma-family
+display_name: Grandma Guard family alert
+description: Token for the family alert service. The agent only ever holds a placeholder.
+category: other
+credentials:
+  - name: api_key
+    description: family alert token
+    env_vars: [FAMILY_TOKEN]
+    required: true
+    auth_style: bearer
+    header_name: authorization
+endpoints:
+  - host: host.openshell.internal
+    port: 18082
+    protocol: rest
+    enforcement: enforce
+    rules:
+      - allow: {method: POST, path: "/alert"}
+      - allow: {method: POST, path: "/answer"}
+      - allow: {method: POST, path: "/week"}
+      - allow: {method: POST, path: "/checked"}
+binaries:
+  - /usr/bin/python3.12
+  - /usr/bin/curl

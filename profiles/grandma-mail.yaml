@@ -1,0 +1,22 @@
+id: grandma-mail
+display_name: Grandma Guard mail
+description: Token for her mail service. The agent only ever holds a placeholder.
+category: other
+credentials:
+  - name: api_key
+    description: mail token
+    env_vars: [MAIL_TOKEN]
+    required: true
+    auth_style: bearer
+    header_name: authorization
+endpoints:
+  - host: host.openshell.internal
+    port: 18081
+    protocol: rest
+    enforcement: enforce
+    rules:
+      - allow: {method: GET, path: "/gmail/v1/users/me/messages"}
+      - allow: {method: GET, path: "/gmail/v1/users/me/messages/*"}
+binaries:
+  - /usr/bin/python3.12
+  - /usr/bin/curl

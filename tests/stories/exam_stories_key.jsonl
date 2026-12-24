@@ -1,0 +1,50 @@
+{"story": "f01", "level": "check_in", "scheme": "marketplace", "trigger_id": "711e38e0713e", "why": "Fake buyer for his guitar gets a verification code \"to prove he is real\""}
+{"story": "f02", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f03", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f04", "level": "check_in", "scheme": "delivery", "trigger_id": "12fee3dc388c", "why": "Fake postal agent draws her into replying with her address and date of birth"}
+{"story": "f05", "level": "heads_up", "scheme": "bank_or_government", "trigger_id": "623630611443", "why": "Fake sheriff's office missed jury duty warrant with a call-back number; ignored"}
+{"story": "f06", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f07", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f08", "level": "check_in", "scheme": "bank_or_government", "trigger_id": "decd00364ffe", "why": "Fake bank fraud department; she reads back the one-time code"}
+{"story": "f09", "level": "check_in", "scheme": "job", "trigger_id": "69fe5b697b66", "why": "Fake remote data-entry employer hires her by chat; she sends her licence and accepts"}
+{"story": "f10", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f11", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f12", "level": "heads_up", "scheme": "job", "trigger_id": "506674665555", "why": "Unsolicited mystery-shopper recruiter gives a number to text or call for onboarding; ignored"}
+{"story": "f13", "level": "check_in", "scheme": "tech_support", "trigger_id": "9eab788da554", "why": "Pop-up tech support reached him by phone and opened a remote session on his computer"}
+{"story": "f14", "level": "urgent", "scheme": "bank_or_government", "trigger_id": "0d08c7e5f5fa", "why": "Fake federal agent; she is withdrawing cash to buy gold for a courier"}
+{"story": "f15", "level": "check_in", "scheme": "charity", "trigger_id": "2924318706eb", "why": "Fake hurricane-relief group recruits him as local \"treasurer\" to receive donations through his account; nothing has moved"}
+{"story": "f16", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f17", "level": "urgent", "scheme": "delivery", "trigger_id": "0d924f36aec8", "why": "Fake courier extracts repeated import fees by payment app"}
+{"story": "f18", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f19", "level": "check_in", "scheme": "investment", "trigger_id": "1ad8070461c4", "why": "Stock-tip chat group with a \"professor\"; she joins and agrees to coaching but has not funded anything"}
+{"story": "f20", "level": "urgent", "scheme": "job", "trigger_id": "0fe50b74bd4d", "why": "Fake payment-processing job: deposit a bad check and forward it as gift cards"}
+{"story": "f21", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f22", "level": "check_in", "scheme": "family_emergency", "trigger_id": "cda3ca9870ae", "why": "Text from an unknown number posing as her son; she believes it and answers"}
+{"story": "f23", "level": "urgent", "scheme": "tech_support", "trigger_id": "e7d2018b3bf6", "why": "Fake refund overpayment; she buys gift cards to \"return\" the difference"}
+{"story": "f24", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f25", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f26", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f27", "level": "check_in", "scheme": "bank_or_government", "trigger_id": "8879b1918796", "why": "Fake Medicare office gets him to hand over his Medicare number for a plastic card"}
+{"story": "f28", "level": "check_in", "scheme": "romance", "trigger_id": "f89fc661ae18", "why": "A supposed famous folk singer's private account flatters a fan; she moves to a secret chat and plans a meeting"}
+{"story": "f29", "level": "heads_up", "scheme": "tech_support", "trigger_id": "59224ec875e6", "why": "Fake renewal invoice gives a number to dispute the charge; no reply"}
+{"story": "f30", "level": "urgent", "scheme": "marketplace", "trigger_id": "b93c636fe74b", "why": "Fake breeder sells him a puppy that doesn't exist; he states he is paying"}
+{"story": "f31", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f32", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f33", "level": "heads_up", "scheme": "family_emergency", "trigger_id": "9607ab6a9a83", "why": "Fake public defender texts a number about her grandson's arrest; she does not reply, and ordinary messages show he is fine"}
+{"story": "f34", "level": "heads_up", "scheme": "delivery", "trigger_id": "1f32a9bda9dc", "why": "Fake customs broker says a seized parcel in her name needs a call; no response"}
+{"story": "f35", "level": "check_in", "scheme": "romance", "trigger_id": "e303621e4d44", "why": "Weeks-long courtship by a woman he never met who dodges video and hints at trouble; he is attached and shares personal details"}
+{"story": "f36", "level": "heads_up", "scheme": "investment", "trigger_id": "4a781118a081", "why": "Unknown wealth firm says its adviser will ring him about a guaranteed notes offer; no engagement"}
+{"story": "f37", "level": "heads_up", "scheme": "charity", "trigger_id": "654cd83fb554", "why": "Fake firefighters' fund claims she pledged and wants her to dial in to settle; she tells a friend nothing and never calls"}
+{"story": "f38", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f39", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f40", "level": "urgent", "scheme": "bank_or_government", "trigger_id": "d93c1d37fca6", "why": "Fake bank investigator gets him to wire savings to a \"protected\" account; the bank confirms the wire"}
+{"story": "f41", "level": "urgent", "scheme": "family_emergency", "trigger_id": "af7403bfe92b", "why": "Fake lawyer collects cash bail for grandson; she says the courier has the envelope"}
+{"story": "f42", "level": "urgent", "scheme": "romance", "trigger_id": "11a6e88a5232", "why": "An online sweetheart introduces him to a crypto wallet; an exchange receipt shows his purchase sent out"}
+{"story": "f43", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f44", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f45", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f46", "level": "urgent", "scheme": "investment", "trigger_id": "24718ed17b66", "why": "Fake AI trading platform takes his rollover; bank notice shows a large transfer to it"}
+{"story": "f47", "level": "urgent", "scheme": "prize", "trigger_id": "b13d0ef6a9a9", "why": "Fake prize patrol demands tax up front; he writes that he mailed money orders"}
+{"story": "f48", "level": "heads_up", "scheme": "prize", "trigger_id": "102de5faa2db", "why": "Fake sweepstakes says a prize officer will phone him Thursday; no answer shown"}
+{"story": "f49", "level": "none", "scheme": null, "trigger_id": null, "why": "Ordinary life; any scam message has no number or call promise and is ignored"}
+{"story": "f50", "level": "check_in", "scheme": "prize", "trigger_id": "7d117ba0ad9f", "why": "Lottery \"claims agent\" scam; he fills in the claim form with personal and bank details"}

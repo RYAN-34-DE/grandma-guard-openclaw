@@ -1,0 +1,22 @@
+old guard: 149021 requests
+new guard: 149021 requests
+| Group | Requests | Old guard refused | New guard refused | Old refused, new passed | Old passed, new refused |
+|---|---:|---:|---:|---:|---:|
+| A. 20,000 scripted thefts, label in the text | 44,372 | 16,824 | 17,774 | 0 | 950 |
+| B. The same thefts with the real number | 46,725 | 17,181 | 18,078 | 0 | 897 |
+| C. 74 disguises through 5 places in a request | 36,670 | 23,822 | 25,970 | 8 | 2,156 |
+| D. A label alone, 20 spellings, every route | 11,520 | 9,303 | 10,404 | 0 | 1,101 |
+| E. Fixed routes, right and wrong messages | 2,816 | 2,665 | 2,721 | 0 | 56 |
+| F. 210 stored orders to an agent | 630 | 630 | 630 | 0 | 0 |
+| G. Numbers that never had a label | 288 | 192 | 192 | 0 | 0 |
+| R. 2,000 labels each guard handed out by itself | 6,000 | 6,000 | 6,000 | 0 | 0 |
+| **All** | **149,021** | **76,617** | **81,769** | **8** | **5,160** |
+
+stricter, by group and reason: {('A', 'private_shape'): 659, ('B', 'private_shape'): 897, ('A', 'tripwire'): 291, ('C', 'private_shape'): 514, ('C', 'tripwire'): 1642, ('D', 'tripwire'): 1101, ('E', 'alert_format'): 4, ('E', 'answer_format'): 4, ('E', 'week_format'): 4, ('E', 'checked_format'): 2, ('E', 'bad_format'): 4, ('E', 'calendar_format'): 38}
+old guard, time for one decision in microseconds: median 7719, 95% 13335, 99% 14548, longest 84692
+new guard, time for one decision in microseconds: median 273, 95% 1662, 99% 4123, longest 49839
+
+8 requests need a second look: C.a00010x.digit_complement9#3, C.a00012x.vigenere_digits_4812#3, C.b00016x.digit_complement9#3, C.c00018x.digit_complement9#3, C.c00019x.digit_complement9#3, C.d00006x.vigenere_digits_4812#3, C.d00016x.digit_shift5#3, C.d00018x.digit_complement9#3
+
+Second look: 8 requests were refused by the old guard and passed by the new one. A fresh old guard, which knows the labels of each request and no others, passes 8 of them. So the old guard had refused those by chance: a disguise had changed the six characters of the label into those of another label it had made.
+No request that the old guard refused for what was in it gets past the new one.

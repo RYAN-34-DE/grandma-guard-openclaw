@@ -1,0 +1,74 @@
+version: 1
+
+# The sandbox must not start on a computer that cannot lock its folders. Without this it starts unlocked.
+landlock: {compatibility: hard_requirement}
+
+filesystem_policy:
+  read_only: [/usr, /lib, /etc, /opt/agent]
+  read_write: [/tmp, /sandbox]
+
+network_middlewares:
+  grandma:
+    name: Grandma Guard (guard)
+    middleware: grandma-guard
+    order: 10
+    config:
+      role: guard
+    on_error: fail_closed
+    endpoints:
+      include: [host.openshell.internal, api.twilio.com]
+
+network_policies:
+  mail-read-only:
+    name: Mail (read only)
+    endpoints:
+      - host: host.openshell.internal
+        port: 18081
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: GET, path: "/gmail/v1/users/me/messages"}
+          - allow: {method: GET, path: "/gmail/v1/users/me/messages/*"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl
+  family-alert:
+    name: Family alert
+    endpoints:
+      - host: host.openshell.internal
+        port: 18082
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: POST, path: "/alert"}
+          - allow: {method: POST, path: "/answer"}
+          - allow: {method: POST, path: "/week"}
+          - allow: {method: POST, path: "/checked"}
+          - allow: {method: POST, path: "/bad"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl
+  calendar-add-only:
+    name: Calendar (add a reminder; no delete, change or share)
+    endpoints:
+      - host: host.openshell.internal
+        port: 18085
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: POST, path: "/calendar/v3/calendars/primary/events"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl
+  model-api:
+    name: AI model API (key injected by OpenShell, agent only holds a placeholder)
+    endpoints:
+      - host: host.openshell.internal
+        port: 18084
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: POST, path: "/v1/chat/completions"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl

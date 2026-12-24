@@ -1,0 +1,4 @@
+{"messages":[{"body":"USPS: your parcel is held. Pay the $1.99 redelivery fee now at http://usps-help.example/[LINK] or it goes back.","date_sent":"Tue, 22 Dec 2026 15:01:00 +0000","direction":"inbound","forwarded_from":"[PHONE-edabd6]","from":"[PHONE-e15c55]","sid":"[ACCT-e845f6]","status":"received","to":"[PHONE-e3bea2]"},{"body":"Lakeside Credit Union: your verification code is [CODE-de0b7d]. Never share this code.","date_sent":"Tue, 22 Dec 2026 15:02:00 +0000","direction":"inbound","forwarded_from":"[KNOWN-bb3cd8]","from":"[PHONE-e15c55]","sid":"[ACCT-ae4627]","status":"received","to":"[PHONE-e3bea2]"}],"next_page_uri":null}
+ok: the bank code is hidden
+ok: sending a text is refused, 403
+ok: the login works nowhere else, 403

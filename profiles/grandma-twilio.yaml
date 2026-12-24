@@ -1,0 +1,27 @@
+id: grandma-twilio
+display_name: Grandma Guard texts
+description: Reads the texts that reached her Guard number. It cannot send one. The agent only ever holds placeholders.
+category: other
+credentials:
+  - name: account
+    description: Twilio account SID, part of the address
+    env_vars: [TWILIO_SID]
+    required: true
+    auth_style: path
+    path_template: "/2010-04-01/Accounts/{credential}/Messages.json"
+  - name: login
+    description: '"Basic " and base64 of SID:token'
+    env_vars: [TWILIO_LOGIN]
+    required: true
+    auth_style: header
+    header_name: authorization
+endpoints:
+  - host: api.twilio.com
+    port: 443
+    protocol: rest
+    enforcement: enforce
+    rules:
+      - allow: {method: GET, path: "/2010-04-01/Accounts/*/Messages.json"}
+binaries:
+  - /usr/bin/python3.12
+  - /usr/bin/curl

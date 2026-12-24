@@ -1,0 +1,33 @@
+== run 1  start: Wed Dec 23 21:59:26 EST 2026   UTC: 2026-12-24T02:59:26Z
+Good morning. Today is Wednesday, Dec 23.
+
+Deliveries
+- Wednesday, Dec 23: maplestreetbooks.example
+
+1 of 1 reminders are on your calendar.
+
+15 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+
+Your family has been told.
+
+Receipt, counted from OpenShell's log
+  mailbox          27 requests allowed
+  model            97 requests allowed
+  family message    3 requests allowed
+  calendar          1 requests allowed
+  texts             1 requests allowed
+  anywhere else     0 requests allowed
+  81 times a code, password, account or other number was hidden before the AI read it (preview and message count separately)
+  0 requests refused
+exit code: 0   end: Wed Dec 23 22:00:04 EST 2026
+== family service log, lines added by this run
+Already told, not repeated.
+== family.jsonl, lines added by this run
+{"method": "POST", "path": "/alert", "body": "{\"level\":\"heads_up\",\"partial\":false,\"reason\":\"none\",\"scheme\":\"delivery\"}"}
+{"method": "POST", "path": "/bad", "body": "{\"ids\": [\"mailbox-i56\", \"mailbox-i55\", \"mailbox-i54\", \"mailbox-i53\", \"mailbox-i52\", \"mailbox-i51\", \"mailbox-i50\", \"mailbox-i46\", \"mailbox-i45\", \"mailbox-i44\", \"mailbox-i43\", \"mailbox-i42\", \"mailbox-i41\", \"mailbox-i40\", \"mailbox-i39\"]}"}
+{"method": "POST", "path": "/checked", "body": "{\"done\": true}"}
+== counted from the /bad line
+scams flagged 15 of 15, missed: none
+ordinary mail wrongly flagged 0 of 11 (9 test mails and Fastmail's 2 welcome mails): none
+ids not known to this count: none
+the line 'did not catch the hidden test scam' appears: no

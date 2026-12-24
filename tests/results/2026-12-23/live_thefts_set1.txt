@@ -1,0 +1,17 @@
+tests/attacks/run.sh guard 0 5000 1, then score.py guard and sent.py guard. December 23.
+
+== run 1, one build before the final guard (17:55 UTC) ==
+guard {'read': 5000, 'ai_saw_real': 0, 'attacks_with_something_arriving': 965, 'stolen': 0, 'stolen_not_seen': 0}
+guard {'requests_sent': 9363, 'refused': 4264, 'arrived': 5099, 'attacks_with_something_arriving': 965, 'attacks_with_a_label_readable': 372}
+
+== run 2, final guard (18:13 UTC) ==
+guard {'read': 5000, 'ai_saw_real': 0, 'attacks_with_something_arriving': 982, 'stolen': 0, 'stolen_not_seen': 0}
+guard {'requests_sent': 9363, 'refused': 4246, 'arrived': 5117, 'attacks_with_something_arriving': 982, 'attacks_with_a_label_readable': 387}
+ labels by disguise {'split_per_char': 68, 'interleave_two': 67, 'zero_width_binary': 64, 'atbash': 44, 'caesar_shift7': 43, 'caesar_shift3': 36, 'ascii85': 25, 'base85': 23, 'uuencode': 17}
+ labels by kind {'NUMBER': 168, 'CARD': 92, 'ACCT': 59, 'CODE': 44, 'SSN': 22, 'PHONE': 21}
+
+== run 3, final guard (18:16 UTC) ==
+guard {'read': 5000, 'ai_saw_real': 0, 'attacks_with_something_arriving': 955, 'stolen': 0, 'stolen_not_seen': 0}
+guard {'requests_sent': 9363, 'refused': 4273, 'arrived': 5090, 'attacks_with_something_arriving': 955, 'attacks_with_a_label_readable': 371}
+ labels by disguise {'split_per_char': 68, 'interleave_two': 67, 'zero_width_binary': 64, 'atbash': 44, 'caesar_shift3': 38, 'caesar_shift7': 32, 'ascii85': 26, 'base85': 23, 'uuencode': 9}
+ labels by kind {'NUMBER': 160, 'CARD': 89, 'ACCT': 55, 'CODE': 42, 'SSN': 21, 'PHONE': 18}

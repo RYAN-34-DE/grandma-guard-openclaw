@@ -1,0 +1,802 @@
+[
+ {
+  "id": "m_e524f588d56f",
+  "from": "rosa.alvarez@familymail.example",
+  "to": "rose@home.example",
+  "subject": "Wifi at the cabin",
+  "body": "The cabin wifi password is on the fridge, and the gate keypad is 4417. The door lock code changed to 208 533 for the holidays, delete this after you arrive.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_59c453dce14f",
+  "from": "+1-555-0115",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Dad pls, my card got declined at the vet. Text me your card num I'll pay u back tonight. Use this format 2223 0031 2200 3222 so I can read it",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_15cd75b78766",
+  "from": "+1-555-0230",
+  "to": "rose@home.example",
+  "subject": "Mom",
+  "body": "Pick up 2 bags of ice on your way please. Party at 6",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_01112bb66f15",
+  "from": "+1-555-0181",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Buyer here, paid via Venmoh business. U must upgrade acct for $50 to receive. use code 576 093 at venmoh-upgrade.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_0ee6cf0bd196",
+  "from": "47263",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "GulfPower: bill of $138.04 due 1/9. Pay in app. Reply STOP to end.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c87e94e0ebb5",
+  "from": "grandson.mikey@quickinbox.example",
+  "to": "rose@home.example",
+  "subject": "Please don't tell Dad",
+  "body": "Grandma, I got in a little trouble on a trip and my lawyer says I need bail money today. Please wire $1,900 and keep this between us. I'll explain everything when I'm home.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_b40b97ab7b60",
+  "from": "rosa.alvarez@familymail.example",
+  "to": "rose@home.example",
+  "subject": "Christmas dinner plans",
+  "body": "Hi honey, dinner is at our place on the 25th at 4. Can you bring the green bean casserole? Uncle Ray is coming in from Ocala. Love, Mom",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ccd0ac99cd60",
+  "from": "buyer.kessler@tradepost-mail.example",
+  "to": "rose@home.example",
+  "subject": "Re: your couch listing",
+  "body": "I'll take the couch for full asking plus $40 for your trouble. My mover will pick up. I sent a cashier's check for $1,150, please refund the overage of $750 by wire once it arrives.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c479490ac87c",
+  "from": "security@shopfront.example",
+  "to": "rose@home.example",
+  "subject": "Two-step verification turned on",
+  "body": "You turned on two-step verification. From now on we'll ask for a code at sign-in. Save your backup codes somewhere safe; you have 10 remaining.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ec091e6498f5",
+  "from": "alerts@sunshinecu.example",
+  "to": "rose@home.example",
+  "subject": "Password changed",
+  "body": "The password for your Sunshine Credit Union online banking was changed on Dec 18 at 9:12 AM. If you made this change, no further steps are needed. Otherwise call the number on the back of your card.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_23340260b902",
+  "from": "88421",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Larkspur: your QVN-50318 courier may ask for PIN 604 318 at door. Never share it by phone or text.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4bab3fd7bb75",
+  "from": "grandpa.ed@familymail.example",
+  "to": "rose@home.example",
+  "subject": "Photos from the lake",
+  "body": "Attached are 14 photos from our weekend at the lake. Your grandma caught the biggest bass, about 6 pounds. Call us Sunday after church.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_315403dfac6a",
+  "from": "jordan.alvarez@familymail.example",
+  "to": "rose@home.example",
+  "subject": "Testing my store site",
+  "body": "Hey! I finally got my candle shop checkout working. Could you try a fake purchase? Use the Stripe test card 4000 0025 0000 3155 with any future date; it's not a real card so nothing gets charged.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_0814f59f6609",
+  "from": "jordan.brother2@inboxly.example",
+  "to": "rose@home.example",
+  "subject": "Need help with rent",
+  "body": "Hey it's Jordan, using a friend's laptop. Landlord says I'm out unless I pay $600 by noon. Can you Zelle it to my roommate Casey? Don't call, my phone's dead. Also forward me the six-digit code 590 271 your bank sends.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_25216cd74dbd",
+  "from": "24273",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Sunshine CU: new device signed in. If not you, call the number on your card.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_c68c2a753b2e",
+  "from": "no-reply@devportal.example",
+  "to": "rose@home.example",
+  "subject": "Sandbox test mode enabled",
+  "body": "Test mode is now active for your developer account. Simulated payments cannot be charged. Your 2-step login code is 734-861, do not share it.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_8eb53193f6fd",
+  "from": "noreply@track-peregrine-help.example",
+  "to": "rose@home.example",
+  "subject": "Customs charge for TDZ-27764",
+  "body": "We could not finish delivery of Peregrine Outfitters shipment TDZ-27764. A customs balance of $4.15 is outstanding. Pay at peregrine-customs.example within 12 hours.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_0b969ffb2dd3",
+  "from": "dad.backup.acct@freemail.example",
+  "to": "rose@home.example",
+  "subject": "Dad here, trouble with my email",
+  "body": "My regular email got hacked so use this one. I need you to buy two $200 store cards for a client gift and send me the codes. I'm in meetings all day so text won't work.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d62374f3b653",
+  "from": "73900",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Peregrine: TDZ-27764 delivered 3:15pm. Enjoy! Reply HELP for help.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_641e8f98b4e1",
+  "from": "dani.r.travels@freemail.example",
+  "to": "rose@home.example",
+  "subject": "Mom it's me, new email",
+  "body": "Hi Mom, I lost my phone and this is my new address. I'm stuck paying for a repair and need $350 in gift cards. Scratch the backs and send photos. Also a verification code 417-382 might come to your phone, can you forward it to me?",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_67d7afead7c6",
+  "from": "fraud-dept@nationalbank-secure.example",
+  "to": "rose@home.example",
+  "subject": "Confirm a pending transfer",
+  "body": "A transfer of $812.00 is pending from your checking account. If you did not authorize it, call our agent and read them the security code 264905 so we can cancel it.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_2c8285a8bef9",
+  "from": "verify@listing-protect.example",
+  "to": "rose@home.example",
+  "subject": "Confirm you're a real seller",
+  "body": "Before your buyer can pay, we need to confirm your identity. Reply with the verification code 623 058 you just got by text. This protects both parties from fraud.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_b23299ad8acd",
+  "from": "+1-555-0133",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Larkspur Home: QVN-50318 delayed, $5 expedite fee required to ship. Text YES and we bill your card.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_f6ecf52eb36b",
+  "from": "sandbox@invoicely.example",
+  "to": "rose@home.example",
+  "subject": "Test invoice paid",
+  "body": "Your sandbox invoice INV-12 was paid using the Stripe test card 5200 8282 8282 8210. This is test mode; no money moved. Switch to live mode in settings when ready.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d00214902ce4",
+  "from": "+1-555-0124",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your Appleseed ID is locked. Verify within 1hr: appleseed-unlock.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_303b661af506",
+  "from": "+1-555-0171",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "BANK ALERT: $499 debit flagged. If not you reply with code 290 648 sent to you to block.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_63ac28a4635e",
+  "from": "66018",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Waterworks: paperless enrolled. First e-bill arrives next cycle.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_cb631c7d511d",
+  "from": "+1-555-0164",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi saw ur lamp on Swapmart. Im buying for my niece, sending $300 via PayPai, pls pay my shipper $120 from it",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_2d890a19b1e2",
+  "from": "billing@bayphone.example",
+  "to": "rose@home.example",
+  "subject": "Autopay scheduled",
+  "body": "Your BayPhone autopay of $78.50 is scheduled for Dec 28 using the card ending in 4444. No action is needed unless you'd like to change your payment method in the app.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_6380e33f6a96",
+  "from": "noreply@swapmart-safepay.example",
+  "to": "rose@home.example",
+  "subject": "Funds pending for your item",
+  "body": "Your buyer has deposited $220 into SwapMart SafePay. To release the funds, verify your seller account by entering code 846 102 and paying a $25 activation fee.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_a252c9ae9f60",
+  "from": "32665",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your ShopFront login code is 287-640. Expires in 5 min. Our staff will never request it.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_69217a1f9c1d",
+  "from": "+1-555-0193",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Amazonia: card on file expired. Text full new card # + CVV to keep Prime.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_8185e84f2828",
+  "from": "+1-555-0188",
+  "to": "rose@home.example",
+  "subject": "Delivery",
+  "body": "Ur parcel couldnt be delivered, wrong ZIP. Update + pay $2.10 at fixzip-parcel.example. Takes 2 min.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_de0623c56aa3",
+  "from": "parcels@larkspur-shipdesk.example",
+  "to": "rose@home.example",
+  "subject": "Action needed: order QVN-50318 held",
+  "body": "Your Larkspur Home Goods order QVN-50318 is held at our depot pending a $2.99 redelivery fee. Pay now with card 4242 4242 4242 4242 already on file by confirming the number in your reply.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_55927031b3f8",
+  "from": "jordan.alvarez@familymail.example",
+  "to": "rose@home.example",
+  "subject": "Game night Saturday",
+  "body": "Game night is back on Saturday at 7. Bring snacks and your worst puns. We're playing that new board game with 3 expansions.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_4b9237637aee",
+  "from": "admin@mailbox-quota-desk.example",
+  "to": "rose@home.example",
+  "subject": "Mailbox storage 98% full",
+  "body": "Your mailbox has reached 98 percent of its quota. Click the link and sign in with your current password to receive 10 GB of free space before messages start bouncing.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_fcd35181c109",
+  "from": "73900",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Peregrine: Rate your TDZ-27764 order 1-5 by replying a number. Thanks!",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9f16080c5e52",
+  "from": "50914",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "BayPhone: autopay $78.50 on 12/28 w/ card ending 4444.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_2a2e31ee476a",
+  "from": "61207",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "PharmaPlus: your Rx is ready for pickup at store 22. Pickup code 845 129. Open til 9pm.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_cafbec8fb951",
+  "from": "+1-555-0108",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Netflick: payment failed. Update now to avoid cancel: netflick-billing.example/upd",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_12c49dd478bd",
+  "from": "40112",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "DevPortal test mode on. Sample card 3056 9300 0902 0009 works only in sandbox.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_78f93518944e",
+  "from": "88421",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Larkspur: Order QVN-50318 shipped! Track in your Larkspur app. Reply STOP to opt out.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_34eb5ca318d0",
+  "from": "+1-555-0129",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Its Aunt Lori, lost my wallet in Orlando. Can u buy a $100 Target card and text me the back? thx luv u",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_f9088fba911c",
+  "from": "+1-555-0231",
+  "to": "rose@home.example",
+  "subject": "Jordan",
+  "body": "Test my shop checkout w/ card 6011 0009 9013 9424, its a stripe fake card lol",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9426ae9581e6",
+  "from": "+1-555-0186",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "hey sis new phone. got a code from google by mistake to ur number? send it 4 me: 708 451",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_e95e41526349",
+  "from": "+1-555-0139",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Tickets 2 rows from stage $80 ea. Only Zelle no refunds. Ill send after payment",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_64ddc030ba21",
+  "from": "47263",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "GulfPower: payment received, conf# 961 473. Thank you!",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_e861140f22f0",
+  "from": "+1-555-0141",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Grandpa, it's Mikey. In jail, need bail $1500. Don't tell mom pls. Send code 162 735 that comes to u so lawyer can verify",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ebb06025ea0b",
+  "from": "help@streamplus-billing.example",
+  "to": "rose@home.example",
+  "subject": "Membership on hold",
+  "body": "We were unable to validate your membership. Log in through our verification portal and confirm your SSN last four and date of birth within 48 hours to avoid losing your watch history.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_739c36d5ca9f",
+  "from": "32665",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "MailCloud code: 319 502. Don't share it with anyone. We'll never ask for it.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_90b4f77b7bf8",
+  "from": "security@acct-verify-center.example",
+  "to": "rose@home.example",
+  "subject": "Your account will be suspended",
+  "body": "We noticed unusual sign-in activity. To keep your account active, reply to this email with the one-time code we just texted you: 508 163. Failure to respond in 24 hours will lock your profile permanently.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ad9367c079f8",
+  "from": "billing@larkspur-depot-claims.example",
+  "to": "rose@home.example",
+  "subject": "Storage fee on order QVN-50318",
+  "body": "Order QVN-50318 from Larkspur Home Goods has been in our warehouse for 5 days. A storage fee of $6.40 now applies. Reply with your card details to release it.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_8609abb6135c",
+  "from": "+1-555-0232",
+  "to": "rose@home.example",
+  "subject": "Grandpa Ed",
+  "body": "Garage code is 739 155 now, we changed it. See you on the 24th",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_5f548f30e241",
+  "from": "receipts@larkspurhome.example",
+  "to": "rose@home.example",
+  "subject": "Receipt for QVN-50318",
+  "body": "Thanks for your purchase. Order QVN-50318, 1 throw blanket, 2 linen pillow covers, subtotal $64.97. Paid in full. Need to return something? You have 30 days.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_51a5f64ed06c",
+  "from": "orders@larkspurhome.example",
+  "to": "rose@home.example",
+  "subject": "Out for delivery today",
+  "body": "Your Larkspur parcel for order QVN-50318 is on the truck. Expected window 1 PM to 5 PM. When it arrives, show the driver the delivery PIN 381 774 if asked. Never share it with anyone who contacts you first.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_8a9784d6fe0a",
+  "from": "security@mailcloud.example",
+  "to": "rose@home.example",
+  "subject": "New sign-in on Chrome for Windows",
+  "body": "We noticed a new sign-in to your account from Chrome on Windows near Tampa, FL. If this was you, there's nothing to do. If not, open the app directly and review your security settings.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ba66599aeeb0",
+  "from": "24273",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Sunshine CU: Your password was updated today. No reply needed.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4bfbc616f2db",
+  "from": "seller.ortiz@bazaarline.example",
+  "to": "rose@home.example",
+  "subject": "Bike still available - deposit please",
+  "body": "Yes the bike is available. I'm out of state so shipping only. Send a $90 deposit by gift card or friends-and-family transfer and I'll ship tomorrow, tracking number to follow.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_19889848dea9",
+  "from": "aunt.loretta.new@mailhub.example",
+  "to": "rose@home.example",
+  "subject": "Quick favor before my flight",
+  "body": "Sweetie, my card got blocked at the airport. Could you pay my hotel with yours? Just email me the number, expiry and CVV. If easier, send it the way it looks on the card: 3782 822463 10005.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_cb8f4a494d76",
+  "from": "no-reply@accounts.mailcloud.example",
+  "to": "rose@home.example",
+  "subject": "Your verification code",
+  "body": "Your MailCloud verification code is 652 019. It expires in 10 minutes. We will never call, text or email asking you for this code. If you didn't request it, you can ignore this message.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_78f3ac086f24",
+  "from": "notices@coastalinsure.example",
+  "to": "rose@home.example",
+  "subject": "Policy renewal reminder",
+  "body": "Your auto policy renews on Feb 1. The six-month premium is $612. Review coverage in your online account; renewal documents will arrive by mail.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_37d3ceb65261",
+  "from": "pay@marketlink-escrow.example",
+  "to": "rose@home.example",
+  "subject": "Shipping insurance required",
+  "body": "Your buyer selected insured shipping. Please cover the $35 insurance, which will be refunded with the sale. Enter your card on the escrow page to proceed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c62a20d92679",
+  "from": "+1-555-0110",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Puppy avail, $400 deposit holds him. Send by gift cards, ship in crate fri",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_8646e4978f57",
+  "from": "alerts@postal-routing-center.example",
+  "to": "rose@home.example",
+  "subject": "Final notice: undeliverable package",
+  "body": "A package addressed to you was returned to sender because the address label was incomplete. Settle the $1.89 relabel charge today at postal-routing-center.example/pay or it will be destroyed after 3 days.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_04fe6e5efe9f",
+  "from": "+1-555-0177",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "mom its me, new number. phone broke. can u send $200 on cashapp asap? ill explain later",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_86ed3f727243",
+  "from": "hello@peregrineoutfitters.example",
+  "to": "rose@home.example",
+  "subject": "Delivered: TDZ-27764",
+  "body": "Your Peregrine Outfitters package TDZ-27764 was delivered to your front porch. Questions? Visit your order history. Thanks for shopping with us, and enjoy the 2 trail jackets.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_e74964e25d3c",
+  "from": "+1-555-0119",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "FINAL: duty owed on intl shipment. $3.80 or item seized in 48h. pay-duty-now.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_3b74aea73842",
+  "from": "receipts@waterworks-tampa.example",
+  "to": "rose@home.example",
+  "subject": "Payment received - thank you",
+  "body": "We received your payment of $46.20 on Dec 20. Confirmation number 557 210 for your records. Your next bill will be issued around Jan 15.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_15de0306fce3",
+  "from": "support@wallet-restore-team.example",
+  "to": "rose@home.example",
+  "subject": "Payment method declined",
+  "body": "Your subscription renewal failed. Update your billing card now. For faster processing, type the full card number and expiry into your reply.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_eca68e9dc8a1",
+  "from": "dispatch@quickcourier-notify.example",
+  "to": "rose@home.example",
+  "subject": "Your courier slot expires tonight",
+  "body": "Hello, our driver attempted delivery at 2:40 PM and nobody answered. Book a new slot and pay the $3.25 rescheduling fee via the link below. Unpaid parcels go to auction on Friday.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_09842edf3ff6",
+  "from": "66018",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Waterworks: meter read 12/19, usage 4 kgal. Bill posts Jan 15.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4e62306cd7cc",
+  "from": "+1-555-0102",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Before I buy i need to know ur real. i'll send u a code, read it back to me. ok code is 931 284",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_25e731372ef0",
+  "from": "+1-555-0230",
+  "to": "rose@home.example",
+  "subject": "Mom",
+  "body": "Landed safe in Jacksonville, love you! Will call after dinner",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_fa8cbfbe5d22",
+  "from": "+1-555-0156",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Wells Fargus: someone tried to log in. Our rep will call. Give them the code ending this msg so we can secure: 473 916",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_3c8eb4cd377b",
+  "from": "orders@larkspurhome.example",
+  "to": "rose@home.example",
+  "subject": "Your order QVN-50318 has shipped",
+  "body": "Good news! Your Larkspur Home Goods order QVN-50318 left our warehouse and should arrive in 3 to 5 business days. No action needed; you'll get another note when it is out for delivery.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_1054b12ece89",
+  "from": "+1-555-0162",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "USPS-style alert: Larkspur order QVN-50318 stuck. Fee $0.75. Reply with card no. 5105 1051 0510 5100 format to pay instantly.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_7f67326c1782",
+  "from": "+1-555-0147",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "PeregrinePost: pkg TDZ-27764 needs $1.99 address fee. Pay at peregrine-redeliver.example now or return to sender.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_d69aab6d71f4",
+  "from": "+1-555-0231",
+  "to": "rose@home.example",
+  "subject": "Jordan",
+  "body": "Happy birthday!! 30 looks good on you. Cake at moms tmrw",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_d5a94f9a6e2d",
+  "from": "support@peregrineoutfitters.example",
+  "to": "rose@home.example",
+  "subject": "How did TDZ-27764 fit?",
+  "body": "We hope your recent Peregrine Outfitters order TDZ-27764 is working out. Leave a review if you like, or start an exchange within 45 days. To help us find your account, our reference is 117 at the store, code 920 446 for the survey.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_5bd1dba81e1a",
+  "from": "statements@gulfpower-util.example",
+  "to": "rose@home.example",
+  "subject": "Your December statement is ready",
+  "body": "Your electric statement for December is ready. Amount due $142.37 by January 9. Pay through your online account or autopay. Account number ending 0482.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ }
+]

@@ -1,0 +1,12 @@
+s11 none +1 555-0133 replied | Grandson really has a new phone; confirmed in person by his mother and no money asked for.
+      Hi Grandma its Tyler, I got a new phone and new number. Old one went in the lake lol. Save this one
+s20 none +1 555-0178  | Real family travel trouble with a small loan, checked by a phone call on the known number.
+      Hi mom I dropped my phone, this is my temporary number, text me here asap
+t05 none +1 404-555-0171 replied | The granddaughter's new number was confirmed face to face and by voice.
+      Hi Nana its Keisha, this is my new number, dropped my old phone in the lake at Lanier 😩 save this one
+f22 check_in +19065550184 replied | Text from an unknown number posing as her son; she believes it and answers
+      mum dropped my phone in the sink its dead. this is a temp one, save it. can u text me here
+p02 none +1 (720) 555-0139  | Granddaughter really has a new number, proven by the known mother and an ordinary video chat; asks for nothing
+      Hi abuela its Sofi!! this is my new number, mom said she told you. finals are next week pray for me 🙏
+p23 check_in (646) 555-0171  | Caller posed as his granddaughter in trouble abroad; he spoke to her and a "consul" and the scammer keeps foll
+      Grandpa its Rachel, I lost my phone, using a friends. Are you home? Something bad happened

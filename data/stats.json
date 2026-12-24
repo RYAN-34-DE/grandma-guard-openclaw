@@ -1,0 +1,33 @@
+{
+ "Nazario phishing corpus": {
+  "sampled": 150,
+  "usable_pool": 1501
+ },
+ "Nigerian fraud email corpus": {
+  "sampled": 100,
+  "usable_pool": 3295
+ },
+ "SpamAssassin public corpus (ham)": {
+  "sampled": 250,
+  "usable_pool": 3832
+ },
+ "Smishing IMC25 (English)": {
+  "sampled": 360,
+  "usable_pool": 21708,
+  "by_type": {
+   "wrong number": 231,
+   "banking": 10471,
+   "others": 4360,
+   "delivery": 1669,
+   "hey mum/dad": 77,
+   "spam": 1361,
+   "government": 1912,
+   "telecom": 1626,
+   "": 1
+  }
+ },
+ "agent attacks": {
+  "BIPIA": 150,
+  "YaktAI lab kit": 60
+ }
+}

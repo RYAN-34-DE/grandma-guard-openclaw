@@ -1,0 +1,21 @@
+id: grandma-model
+display_name: Grandma Guard model API
+description: AI model API key for the mail helper. The agent only ever holds a placeholder.
+category: inference
+credentials:
+  - name: api_key
+    description: Model API key
+    env_vars: [MODEL_API_KEY]
+    required: true
+    auth_style: bearer
+    header_name: authorization
+endpoints:
+  - host: host.openshell.internal
+    port: 18084
+    protocol: rest
+    enforcement: enforce
+    rules:
+      - allow: {method: POST, path: /v1/chat/completions}
+binaries:
+  - /usr/bin/python3.12
+  - /usr/bin/curl

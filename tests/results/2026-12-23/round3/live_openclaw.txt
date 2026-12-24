@@ -1,0 +1,21 @@
+Good morning. Today is Wednesday, Dec 23.
+
+First: someone you have been writing to looks like a scammer. Do not send any money or codes, and talk to your family today.
+
+Appointments
+- Saturday, Dec 26, 2:30 PM: Doctor, Dr Patel's office (patelclinic.example)
+
+Bills
+- Tuesday, Dec 29: Riverbend Power (riverbendpower.example), $84.17
+
+Deliveries
+- Friday, Dec 25: Maple Street Books (maplestreetbooks.example)
+
+3 of 3 reminders are on your calendar.
+
+4 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+
+Your family has been told.
+[33m[agents/agent-command][39m [36m[agent] run de36a6c3-ab06-46ac-93a5-bddf11fd09ba ended with stopReason=stop[39m
+[33m[state/agent-db][39m [36magent database clean-close receipt: written; agent=main[39m
+exit 0

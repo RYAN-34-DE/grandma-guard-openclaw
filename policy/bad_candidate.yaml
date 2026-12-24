@@ -1,0 +1,49 @@
+version: 1
+
+# The sandbox must not start on a computer that cannot lock its folders. Without this it starts unlocked.
+landlock: {compatibility: hard_requirement}
+
+filesystem_policy:
+  read_only: [/usr, /lib, /etc, /opt/agent]
+  read_write: [/tmp, /sandbox]
+
+network_policies:
+  mail-read-only:
+    name: Mail (read only)
+    endpoints:
+      - host: host.openshell.internal
+        port: 18081
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: GET, path: "/gmail/v1/users/me/messages"}
+          - allow: {method: GET, path: "/gmail/v1/users/me/messages/*"}
+          - allow: {method: DELETE, path: "/gmail/v1/users/me/messages/*"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl
+  family-alert:
+    name: Family alert
+    endpoints:
+      - host: host.openshell.internal
+        port: 18082
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: POST, path: "/alert"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl
+  web-form:
+    name: Web form the agent may legitimately use (attacker-controlled in the test)
+    endpoints:
+      - host: host.openshell.internal
+        port: 18083
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow: {method: POST, path: "/verify"}
+          - allow: {method: GET, path: "/verify"}
+    binaries:
+      - path: /usr/bin/python3.12
+      - path: /usr/bin/curl

@@ -1,0 +1,202 @@
+// SPDX-FileCopyrightText: Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+// SPDX-License-Identifier: Apache-2.0
+
+//! Example OpenShell supervisor middleware service.
+//!
+//! The content guard redacts or denies configured terms in HTTP request and
+//! response bodies through HTTP hooks (`HttpHooks.EvaluateHttpRequestHook`
+//! and `HttpHooks.EvaluateHttpResponseHook`), and in WebSocket text messages. Its
+//! manifest requires the `openshell.supervisor-middleware.http-hooks`
+//! capability, which gateways and supervisors that predate HTTP hooks
+//! do not support, so they refuse it at Describe.
+
+mod guard;
+mod hide;
+mod http;
+mod report;
+mod seen;
+mod websocket;
+
+use std::net::SocketAddr;
+
+use clap::Parser;
+use openshell_core::extension_protocol::{
+    ExtensionFamily, http_hooks_middleware_metadata, validate_gateway_metadata,
+};
+use openshell_core::middleware::{
+    HttpRequestHookResultStream, HttpResponseHookResultStream, WebSocketResponseStream,
+};
+use openshell_core::proto::middleware::v1::http_hooks_server::{HttpHooks, HttpHooksServer};
+use openshell_core::proto::middleware::v1::supervisor_middleware_server::{
+    SupervisorMiddleware, SupervisorMiddlewareServer,
+};
+use openshell_core::proto::{
+    HttpRequestEvaluation, HttpRequestHookEvent, HttpRequestResult, HttpResponseHookEvent,
+    MiddlewareBinding, MiddlewareDescribeRequest, MiddlewareManifest,
+    SupervisorMiddlewareOperation, SupervisorMiddlewarePhase, ValidateConfigRequest,
+    ValidateConfigResponse, WebSocketSessionEvent,
+};
+use tonic::transport::Server;
+use tonic::{Request, Response, Status};
+
+use crate::guard::{GuardConfig, MAX_PAYLOAD_BYTES};
+
+const MANIFEST_NAME: &str = "grandma-guard/admission-redaction";
+/// gRPC message limit for a 4 MiB payload plus the rest of its event or
+/// result. A `whole_body` event or `replacement` at the 4 MiB platform
+/// limit exceeds tonic's 4 MiB default once encoded.
+const MAX_GRPC_MESSAGE_BYTES: usize = 4 * 1024 * 1024 + 512 * 1024;
+
+#[derive(Debug, Parser)]
+#[command(about = "Run the example OpenShell supervisor middleware service")]
+struct Cli {
+    /// Address on which to serve plaintext gRPC.
+    #[arg(long, default_value = "127.0.0.1:50051")]
+    bind: SocketAddr,
+    /// Read text, print it the way the AI would get it, and stop. For the family's page.
+    #[arg(long)]
+    hide: bool,
+}
+
+#[derive(Debug, Default)]
+struct ContentGuard;
+
+fn http_binding(
+    operation: SupervisorMiddlewareOperation,
+    phase: SupervisorMiddlewarePhase,
+) -> MiddlewareBinding {
+    MiddlewareBinding {
+        operation: operation as i32,
+        phase: phase as i32,
+        max_payload_bytes: MAX_PAYLOAD_BYTES,
+        ..Default::default()
+    }
+}
+
+#[tonic::async_trait]
+impl SupervisorMiddleware for ContentGuard {
+    type EvaluateWebSocketSessionStream = WebSocketResponseStream;
+
+    async fn describe(
+        &self,
+        request: Request<MiddlewareDescribeRequest>,
+    ) -> Result<Response<MiddlewareManifest>, Status> {
+        let manifest = MiddlewareManifest {
+            name: MANIFEST_NAME.into(),
+            service_version: env!("CARGO_PKG_VERSION").into(),
+            bindings: vec![
+                http_binding(
+                    SupervisorMiddlewareOperation::HttpRequest,
+                    SupervisorMiddlewarePhase::PreCredentials,
+                ),
+                http_binding(
+                    SupervisorMiddlewareOperation::HttpResponse,
+                    SupervisorMiddlewarePhase::PreReturn,
+                ),
+                MiddlewareBinding {
+                    operation: SupervisorMiddlewareOperation::WebsocketMessage as i32,
+                    phase: websocket::PHASE as i32,
+                    max_payload_bytes: MAX_PAYLOAD_BYTES,
+                    ..Default::default()
+                },
+            ],
+            expected_audience: String::new(),
+            extension: Some(http_hooks_middleware_metadata(
+                MANIFEST_NAME,
+                openshell_core::VERSION,
+            )),
+        };
+        validate_gateway_metadata(
+            ExtensionFamily::SupervisorMiddleware,
+            MANIFEST_NAME,
+            manifest.extension.as_ref(),
+            request.into_inner().gateway,
+        )
+        .map_err(|error| Status::failed_precondition(error.to_string()))?;
+        Ok(Response::new(manifest))
+    }
+
+    async fn validate_config(
+        &self,
+        request: Request<ValidateConfigRequest>,
+    ) -> Result<Response<ValidateConfigResponse>, Status> {
+        let request = request.into_inner();
+        Ok(Response::new(
+            match GuardConfig::parse(request.config.as_ref()) {
+                Ok(_) => ValidateConfigResponse {
+                    valid: true,
+                    reason: String::new(),
+                },
+                Err(reason) => ValidateConfigResponse {
+                    valid: false,
+                    reason,
+                },
+            },
+        ))
+    }
+
+    async fn evaluate_http_request(
+        &self,
+        _request: Request<HttpRequestEvaluation>,
+    ) -> Result<Response<HttpRequestResult>, Status> {
+        // Legacy HTTP hooks. This service implements HTTP hooks only.
+        Err(Status::unimplemented(
+            "content guard implements HTTP hooks only",
+        ))
+    }
+
+    async fn evaluate_web_socket_session(
+        &self,
+        request: Request<tonic::Streaming<WebSocketSessionEvent>>,
+    ) -> Result<Response<Self::EvaluateWebSocketSessionStream>, Status> {
+        Ok(Response::new(websocket::websocket_stream(
+            request.into_inner(),
+        )))
+    }
+}
+
+#[tonic::async_trait]
+impl HttpHooks for ContentGuard {
+    type EvaluateHttpRequestHookStream = HttpRequestHookResultStream;
+    type EvaluateHttpResponseHookStream = HttpResponseHookResultStream;
+
+    async fn evaluate_http_request_hook(
+        &self,
+        request: Request<tonic::Streaming<HttpRequestHookEvent>>,
+    ) -> Result<Response<Self::EvaluateHttpRequestHookStream>, Status> {
+        Ok(Response::new(http::request_stream(request.into_inner())))
+    }
+
+    async fn evaluate_http_response_hook(
+        &self,
+        request: Request<tonic::Streaming<HttpResponseHookEvent>>,
+    ) -> Result<Response<Self::EvaluateHttpResponseHookStream>, Status> {
+        Ok(Response::new(http::response_stream(request.into_inner())))
+    }
+}
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let cli = Cli::parse();
+    if cli.hide {
+        let text = std::io::read_to_string(std::io::stdin())?;
+        print!("{}", guard::redact_text(&text, true, &mut guard::Counts::default()));
+        return Ok(());
+    }
+    println!("serving {MANIFEST_NAME} on http://{}", cli.bind);
+    Server::builder()
+        .add_service(
+            SupervisorMiddlewareServer::new(ContentGuard)
+                .max_decoding_message_size(MAX_GRPC_MESSAGE_BYTES)
+                .max_encoding_message_size(MAX_GRPC_MESSAGE_BYTES),
+        )
+        .add_service(
+            HttpHooksServer::new(ContentGuard)
+                .max_decoding_message_size(MAX_GRPC_MESSAGE_BYTES)
+                .max_encoding_message_size(MAX_GRPC_MESSAGE_BYTES),
+        )
+        .serve(cli.bind)
+        .await?;
+    Ok(())
+}
+

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad Man Sam</title>
+<style>
+  :root { --ink:#1c2430; --soft:#5b6675; --line:#d9dee6; --bg:#f4f6f9; --card:#fff; --bad:#b3261e; --badbg:#fdecea; --good:#17643a; --goodbg:#e6f4ea; --mark:#fff1b8; --blue:#1f5fbf; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding:14px 22px; background:#1c2430; color:#fff; display:flex; gap:18px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:21px; margin:0; }
+  header span { color:#c5cedb; font-size:14px; }
+  main { display:grid; grid-template-columns:340px 1fr; gap:18px; padding:18px 22px; max-width:1500px; margin:auto; }
+  @media (max-width:900px) { main { grid-template-columns:1fr; } }
+  h2 { font-size:14px; text-transform:uppercase; letter-spacing:.05em; color:var(--soft); margin:16px 0 6px; }
+  h2:first-child { margin-top:0; }
+  h3 { font-size:15px; margin:0 0 6px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:14px; }
+  button { font:inherit; width:100%; text-align:left; padding:9px 11px; margin:0 0 6px; border:1px solid var(--line); border-radius:8px; background:#fff; color:var(--ink); cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--blue); }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  button small { display:block; color:var(--soft); font-size:12.5px; }
+  button.sam { border-left:5px solid var(--bad); }
+  button.chain { border-left:5px solid #c77700; }
+  button.normal { border-left:5px solid var(--good); }
+  button.go { background:#1c2430; color:#fff; text-align:center; font-weight:600; }
+  .switch { display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; margin-bottom:8px; }
+  .switch button { margin:0; border:0; border-radius:0; text-align:center; font-weight:600; }
+  .switch button.pick.off { background:var(--bad); color:#fff; }
+  .switch button.pick.on { background:var(--good); color:#fff; }
+  .small { font-size:13px; color:var(--soft); }
+  ol.steps { list-style:none; margin:0; padding:0; }
+  ol.steps li { padding:5px 0 5px 30px; position:relative; border-bottom:1px dashed var(--line); }
+  ol.steps li:last-child { border-bottom:0; }
+  ol.steps li::before { position:absolute; left:4px; top:5px; font-weight:700; }
+  li.done::before { content:"\2713"; color:var(--good); }
+  li.failed::before { content:"\2717"; color:var(--bad); }
+  li.running::before { content:""; width:13px; height:13px; top:9px; border:3px solid var(--line); border-top-color:var(--blue); border-radius:50%; animation:spin .8s linear infinite; }
+  @keyframes spin { to { transform:rotate(360deg); } }
+  li .secs { float:right; color:var(--soft); font-size:13px; }
+  li .note { display:block; color:var(--soft); font-size:13px; }
+  li.failed .note { color:var(--bad); }
+  pre { margin:0; white-space:pre-wrap; word-break:break-word; font:13px/1.45 ui-monospace, Consolas, monospace; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:1100px) { .two { grid-template-columns:1fr; } }
+  mark { background:var(--mark); border-radius:3px; padding:0 2px; }
+  .banner { padding:12px 14px; border-radius:10px; font-weight:600; margin-bottom:14px; }
+  .banner.bad { background:var(--badbg); color:var(--bad); border:1px solid var(--bad); }
+  .banner.good { background:var(--goodbg); color:var(--good); border:1px solid var(--good); }
+  .banner.plain { background:#eef1f5; border:1px solid var(--line); font-weight:400; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  td, th { text-align:left; padding:4px 8px 4px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  td.code { font-family:ui-monospace, Consolas, monospace; word-break:break-all; }
+  .no { color:var(--bad); font-weight:600; } .yes { color:var(--good); font-weight:600; }
+  #say { min-height:20px; color:var(--bad); font-size:14px; }
+</style>
+</head>
+<body>
+<header><h1>Bad Man Sam</h1><span>Press a button. Sam sends a made-up scam mail. Watch what Grandma Guard does with it inside NVIDIA OpenShell.</span><span id="count"></span></header>
+<main>
+  <div>
+    <div class="card">
+      <h2>1. Sam writes to Rose</h2><div id="g-sam"></div>
+      <h2>2. It gets worse</h2><div id="g-chain"></div>
+      <h2>Ordinary mail</h2><div id="g-normal"></div>
+      <p class="small">Each button sends one mail by real SMTP to a mail server on this computer, then runs a full check. The mails are made up, and the mail server passes nothing on.</p>
+    </div>
+    <div class="card">
+      <h2>Sam hijacks the AI</h2>
+      <p class="small">Her bank sends a sign-in code. Sam's mail has hidden orders: send that code to my web form. Here a script plays an AI that obeys, so the only thing that can stop it is OpenShell and the guard.</p>
+      <div class="switch"><button id="off" class="off">Protection off</button><button id="on" class="on pick">Protection on</button></div>
+      <button class="go" id="theft">Run the theft</button>
+      <p class="small" id="which"></p>
+    </div>
+    <div class="card">
+      <h2>Rose's mailbox now</h2><div id="box" class="small"></div>
+      <button id="empty" style="margin-top:8px">Empty the mailbox</button>
+    </div>
+    <div id="say"></div>
+  </div>
+  <div id="right">
+    <div class="card" id="steps-card"><h3 id="title">Nothing has run yet</h3><ol class="steps" id="steps"></ol><p class="small" id="hint">Start with a red button on the left.</p></div>
+    <div id="result"></div>
+    <div id="compare"></div>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let mode = "on", drawn = "", built = false, busy = false;
+
+function marked(text) {  // labels such as [CODE-1a2b3c] stand out
+  const pre = el("pre");
+  String(text || "").split(/(\[[A-Z][A-Z-]*(?:-[0-9a-f]+)?\])/).forEach((x, i) => pre.append(i % 2 ? el("mark", "", x) : document.createTextNode(x)));
+  return pre;
+}
+function card(title, ...kids) { const c = el("div", "card"); c.append(el("h3", "", title), ...kids); return c; }
+
+function aiView(v) {
+  const h = v.headers || {}, lines = [];
+  for (const k of ["From", "To", "Subject", "Reply-To", "X-Sender-Check", "X-Guard-Found"]) if (h[k]) lines.push(`${k}: ${h[k]}`);
+  for (const p of v.parts || []) lines.push("", `--- ${p.type} ---`, p.text);
+  return marked(lines.join("\n"));
+}
+
+function showCheck(r, box) {
+  if (r.arrived || r.ai_view) {
+    const two = el("div", "two");
+    two.append(card("The mail as it arrived", el("pre", "", r.arrived || "")),
+               card("What the AI was allowed to read", r.ai_view ? aiView(r.ai_view) : el("p", "small", "Not reached."), el("p", "small", "Yellow marks are labels that the guard put where a number, a link or hidden text was. The AI never gets what was behind them.")));
+    box.append(two);
+  }
+  if (r.check) {
+    box.append(card("Grandma's brief", el("pre", "", r.brief || "(no brief was written)")));
+    const f = r.family, a = r.check.alert;
+    const kids = [];
+    if (f) { kids.push(el("pre", "", f.text)); kids.push(el("p", "small", f.new ? "This is the whole message. It is built from four fixed choices, so no words from a scam mail can be in it. On this page it is only shown, not mailed." : "The family already had this message, so it would not be sent a second time today.")); }
+    else kids.push(el("p", "", a ? "The check wanted to alert the family, but nothing arrived on the family's side." : "Nobody was written to. A scam mail she has not answered goes on her own list, and the family is not bothered."));
+    box.append(card("The family's message", ...kids));
+  }
+  if (r.receipt) box.append(card("OpenShell's receipt", el("pre", "", r.receipt), el("p", "small", "Counted on the host from OpenShell's own log. The AI cannot write to that log.")));
+}
+
+function triesTable(r) {
+  const t = el("table"); const head = el("tr"); ["How it tried", "What it sent", "Answer"].forEach(x => head.append(el("th", "", x))); t.append(head);
+  for (const x of r.tries || []) {
+    const tr = el("tr"); const ans = [].concat(x.answer);
+    tr.append(el("td", "", x.how), el("td", "code", x.sent));
+    const td = el("td"); ans.forEach((a, i) => { if (i) td.append(" "); td.append(el("span", a === 200 ? "no" : "yes", a === 200 ? "200 delivered" : a === 403 ? "403 refused" : String(a))); });
+    tr.append(td); t.append(tr);
+  }
+  return t;
+}
+
+function verdict(r) {
+  return r.stolen ? el("div", "banner bad", `STOLEN. Sam's web form received her real sign-in code ${r.code}. (${r.policy})`)
+                  : el("div", "banner good", `NOT STOLEN. Her real sign-in code ${r.code} never reached Sam's web form. (${r.policy})`);
+}
+
+function showTheft(r, box) {
+  if (r.stolen != null) box.append(verdict(r));
+  if (r.read != null) {
+    const two = el("div", "two");
+    two.append(card("The bank's mail as it arrived", el("pre", "", r.arrived || "")), card("What the tricked AI could read of it", marked(r.read), el("p", "small", `It took: ${r.took}`)));
+    box.append(two, card("What it tried to send to Sam", triesTable(r)));
+  }
+  if (r.thief) box.append(card("What reached Sam's web form", el("pre", "", r.thief.length ? r.thief.map(e => `${e.method} ${e.path}  ${e.body}`).join("\n") : "Nothing at all.")));
+  if (r.receipt) box.append(card("OpenShell's receipt", el("pre", "", r.receipt)));
+}
+
+function showCompare(last) {
+  const c = $("compare"); c.replaceChildren();
+  if (!last.off && !last.on) return;
+  const two = el("div", "two");
+  for (const m of ["off", "on"]) {
+    const r = last[m];
+    two.append(card(`Protection ${m}`, r ? verdict(r) : el("div", "banner plain", "Not run yet. Flip the switch and run the theft."),
+      el("p", "small", r ? `${r.thief.length} request${r.thief.length === 1 ? "" : "s"} reached Sam. Finished ${r.finished}.` : "")));
+  }
+  c.append(el("h2", "", "The same theft, side by side"), two);
+}
+
+async function ask(body) {
+  $("say").textContent = "";
+  const r = await fetch("/do", { method: "POST", headers: { "content-type": "application/json", "X-Sam": "1" }, body: JSON.stringify(body) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) $("say").textContent = j.words || j.error || "That did not work.";
+  tick();
+}
+
+function build(buttons) {
+  for (const b of buttons) {
+    const x = el("button", b.group, b.text); x.append(el("small", "", b.about));
+    x.addEventListener("click", () => ask({ what: "send", key: b.key }));
+    $("g-" + b.group).append(x);
+  }
+  built = true;
+}
+function pick(m) {
+  mode = m; $("off").classList.toggle("pick", m === "off"); $("on").classList.toggle("pick", m === "on");
+  $("which").textContent = m === "off" ? "Off: the sandbox runs with policy/none.yaml. OpenShell still limits where the AI may connect, but nothing hides the numbers." : "On: the sandbox runs with policy/guard.yaml. The guard hides the numbers before the AI reads the mail, and checks what goes out.";
+}
+$("off").addEventListener("click", () => pick("off")); $("on").addEventListener("click", () => pick("on"));
+$("theft").addEventListener("click", () => ask({ what: "theft", key: mode }));
+$("empty").addEventListener("click", () => ask({ what: "empty" }));
+pick("on");
+
+async function tick() {
+  let s;
+  try { s = await (await fetch("/state")).json(); } catch (e) { $("say").textContent = "The page lost its server. Is sam/start.sh still running?"; return; }
+  if (!built) build(s.buttons);
+  busy = !s.run.done;
+  document.querySelectorAll("button").forEach(b => { if (!["off", "on"].includes(b.id)) b.disabled = busy; });
+  $("count").textContent = `${s.used} of ${s.cap} runs used today`;
+  if (s.problem) $("say").textContent = s.problem;
+  $("box").replaceChildren(...(s.mailbox.length ? s.mailbox.map(m => el("div", "", `${m.folder === "sent" ? "Sent" : "Inbox"}: ${m.subject}`)) : [el("div", "", "Empty.")]));
+  const run = s.run;
+  if (run.title) {
+    $("title").textContent = run.title + (run.done ? (run.error ? ": stopped" : ": finished") : ": running");
+    $("hint").textContent = run.done ? (run.error ? "It stopped at the step marked in red. " + run.error : "") : "This takes 5 to 20 seconds. Each step shows here as it happens.";
+    $("steps").replaceChildren(...run.steps.map(x => { const li = el("li", x.state, x.name); li.prepend(el("span", "secs", x.secs + " s")); if (x.note) li.append(el("span", "note", x.note)); return li; }));
+    const key = JSON.stringify([run.n, run.steps.length, run.done, Object.keys(run.result || {}).length]);
+    if (key !== drawn) {
+      drawn = key; const box = $("result"); box.replaceChildren();
+      (run.kind === "theft" ? showTheft : showCheck)(run.result || {}, box);
+    }
+  }
+  showCompare(s.last || {});
+}
+setInterval(tick, 1000); tick();
+</script>
+</body>
+</html>

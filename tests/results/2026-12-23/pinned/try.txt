@@ -1,0 +1,9 @@
+test result: ok. 50 passed; 0 failed; 4 ignored; 0 measured; 0 filtered out; finished in 3.66s
+without the guard: read 5000 | whole number readable: 5000 
+with the guard:    read 5000 | whole number readable: 0 
+without the guard: read 5000 | whole number readable: 5000 
+with the guard:    read 5000 | whole number readable: 0 
+without the guard: read 5000 | whole number readable: 5000 
+with the guard:    read 5000 | whole number readable: 0 
+without the guard: read 5000 | whole number readable: 5000 
+with the guard:    read 5000 | whole number readable: 0 

@@ -1,0 +1,5 @@
+ok   the words on the page are read, not only the hidden ones
+ok   the AI hears that words are hidden in the file
+ok   a moving picture is read to its end
+ok   the AI hears that a long file was not read to its end
+ok   an honest PDF is read as before

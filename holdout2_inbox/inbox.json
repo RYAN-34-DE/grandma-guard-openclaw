@@ -1,0 +1,802 @@
+[
+ {
+  "id": "m_9d6908da12",
+  "from": "+1-555-0211",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your FirstCoast code is 690148. Don't share it with anyone, including us.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_01f664e7e7",
+  "from": "parcels@swiftroute-alerts.example",
+  "to": "rose@home.example",
+  "subject": "Action needed: LKO-48213 held",
+  "body": "Your Lakeside Outfitters parcel LKO-48213 is held at our depot. A $2.99 redelivery fee is outstanding. Enter card 4242 4242 4242 4242 style details at swiftroute-alerts.example/pay within 24 hours.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_b377539400",
+  "from": "+1-555-0104",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Parcel at warehouse. Customs fee owed. Enter card 6011111111111117 to release now.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_0ca563730b",
+  "from": "jake.harris@homemail.example",
+  "to": "rose@home.example",
+  "subject": "Wifi at the beach house",
+  "body": "The wifi password for the rental is on the fridge; the door keypad is 503917. See you Friday.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c6f3aa4f0b",
+  "from": "+1-555-0235",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "PalmCard: statement ready, min due $35 on Jan 18.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_80be81de85",
+  "from": "+1-555-0203",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Pickup ready at store #12. Show code 238906 at the counter.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4aa91b2301",
+  "from": "privacy@cloudvault.example",
+  "to": "rose@home.example",
+  "subject": "Password changed",
+  "body": "Your password was changed on Dec 20. If you did this, no further action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_2f92d461cc",
+  "from": "accounts@gulfcoast-isp.example",
+  "to": "rose@home.example",
+  "subject": "Internet plan renewal",
+  "body": "Your 300 Mbps plan renews on Jan 3 at $55/month. Reference number 640281 for your records.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_52eb90bbc2",
+  "from": "verify@swapmarket-safety.example",
+  "to": "rose@home.example",
+  "subject": "Seller verification required",
+  "body": "To get paid for your bike, confirm you are real by sending the code ending in 3: 908213.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_939aae2617",
+  "from": "+1-555-0114",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "IRS: tax refund of $812 waiting. Claim with SSN at irs-refund.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_274b2962f1",
+  "from": "hello@pinewoodbooks.example",
+  "to": "rose@home.example",
+  "subject": "Your reading list",
+  "body": "Readers who bought 'Gulf Tides' also liked 3 new titles. Browse anytime on our site.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_42f1d5c876",
+  "from": "+1-555-0201",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Lakeside Outfitters: LKO-48213 is on the way. Track in your account.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a8e3587111",
+  "from": "grandpa.joe@homemail.example",
+  "to": "rose@home.example",
+  "subject": "Photos from the reunion",
+  "body": "Attached 14 pictures from the picnic. The one with the dog is my favorite.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_04003451a2",
+  "from": "+1-555-0204",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Sandbox order placed with test card 5200-8282-8282-8210. Dev mode only.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ce0cc37578",
+  "from": "+1-555-0225",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Aunt Marie: game starts 7:30, channel 4",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ea813ed5bc",
+  "from": "statements@palmcard.example",
+  "to": "rose@home.example",
+  "subject": "Minimum payment reminder",
+  "body": "Your card statement closing balance is $246.10. Minimum $35 due Jan 18.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_418fd9ccd2",
+  "from": "orders@lakesideoutfitters.example",
+  "to": "rose@home.example",
+  "subject": "Your order LKO-48213 has shipped",
+  "body": "Good news! Order LKO-48213 left our warehouse. It should arrive in 3-5 business days. No action needed.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_55be267252",
+  "from": "+1-555-0223",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Grandpa: Happy birthday kiddo! 39 looks good on you",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_6476621e8b",
+  "from": "danny.newphone@freemail.example",
+  "to": "rose@home.example",
+  "subject": "hey it's me",
+  "body": "Mom I broke my phone, this is my temporary email. Can you buy me two $200 gift cards and send the codes? I'll explain later, please hurry.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ec2bc25e46",
+  "from": "sis.kayla@mailzap.example",
+  "to": "rose@home.example",
+  "subject": "quick favor",
+  "body": "Kayla here from a friend's account. My bank app wants a code sent to your phone, can you forward me 254870? Need it for rent.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_5750c431f3",
+  "from": "alerts@creditunion.example",
+  "to": "rose@home.example",
+  "subject": "Two-factor enabled",
+  "body": "You turned on 2-step verification. Keep your 10 backup codes in a safe place.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_fc55eb1553",
+  "from": "hello@pinewoodbooks.example",
+  "to": "rose@home.example",
+  "subject": "Delivered: PWB-90517",
+  "body": "Your Pinewood Books order PWB-90517 was delivered on your porch. Enjoy your 2 books!",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_1cb2ac6790",
+  "from": "buyer.jordan@tradepost-mail.example",
+  "to": "rose@home.example",
+  "subject": "Re: your sofa listing",
+  "body": "I'll pay $50 over asking. My mover will pick up. I sent payment, but you need to pay the $120 escrow release fee first. Test card for refund: 5555-5555-5555-4444.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_43efb83533",
+  "from": "aunt.marie@homemail.example",
+  "to": "rose@home.example",
+  "subject": "Recipe you asked for",
+  "body": "Key lime pie: 3 egg yolks, 1 can condensed milk, half cup lime juice. Bake 15 min at 350.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ffe914fb0e",
+  "from": "+1-555-0115",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Netflix: membership paused. Text back the code we sent (5 9 4 1 2 6) to resume.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9774bc12db",
+  "from": "noreply@usps-track-help.example",
+  "to": "rose@home.example",
+  "subject": "Customs duty unpaid",
+  "body": "Package for order PWB-90517 cannot clear customs until a $1.75 duty is paid. Reply with the verification code 581204 we just texted you so we can release it.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_4546bfb0ab",
+  "from": "+1-555-0103",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Pinewood order PWB-90517 return to sender pending. Pay $2.50 at pwb-redeliver.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_59d6d75130",
+  "from": "+1-555-0111",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "FirstCoast Bank: account frozen. Call us back and read the 6-digit code 218439 to unlock.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a9230d0d9d",
+  "from": "receipts@devstore-sandbox.example",
+  "to": "rose@home.example",
+  "subject": "Sandbox receipt",
+  "body": "Test mode receipt for your developer account: charge of $0.00 placed with 4000 0566 5566 5556. No real money moved.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_9582e342af",
+  "from": "rentals@cozyloft-listings.example",
+  "to": "rose@home.example",
+  "subject": "Apartment available - deposit",
+  "body": "The unit is yours if you send the $700 deposit by gift card. I'm overseas so viewing isn't possible.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_9fbbed4cf4",
+  "from": "+1-555-0113",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Zelle alert: $480 sent to M. Ortiz? If not you, reply NO and we'll call.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_de9d353108",
+  "from": "orders@lakesideoutfitters.example",
+  "to": "rose@home.example",
+  "subject": "How did we do?",
+  "body": "Thanks for shopping. Rate order LKO-48213 when it arrives. Pickup code for returns desk: 316724.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_2a0800ee55",
+  "from": "+1-555-0224",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Kayla: bike lock is 856017, borrowed it yesterday sorry",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_4419793b00",
+  "from": "+1-555-0232",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "ApiHost test billing: test card 4000002500003155 charged $0 (test mode).",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_5cf47baf72",
+  "from": "+1-555-0213",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "CreditUnion: verification code 3-0-7-5-2-9. We never call asking for it.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_d86fb49046",
+  "from": "+1-555-0105",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Your address is incomplete, package cannot ship. Update + pay $0.30: addr-fix.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_27c765ff68",
+  "from": "+1-555-0234",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Gulf ISP: plan renews Jan 3 at $55. Reply STOP to opt out.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_5a16f6a491",
+  "from": "+1-555-0233",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Water: payment received, conf# 512386. Thank you.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_088f8a1ddb",
+  "from": "+1-555-0132",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Is the bike available? To be sure you're real, send me the Google code: 925713",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_90093616c2",
+  "from": "sis.kayla@homemail.example",
+  "to": "rose@home.example",
+  "subject": "Locker combo",
+  "body": "Forgot to tell you, the gym locker I lent you opens with 772041. No rush returning the key.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_ea3d1c2734",
+  "from": "+1-555-0231",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Sunshine Electric: $98.12 bill posted, autopay Jan 9.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a454122269",
+  "from": "account@mailhost.example",
+  "to": "rose@home.example",
+  "subject": "New sign-in on Chrome",
+  "body": "We noticed a sign-in from Tampa, FL. If this was you, ignore this. Otherwise change your password in settings.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_4026f2ff3c",
+  "from": "shipping@safe-delivery-escrow.example",
+  "to": "rose@home.example",
+  "subject": "Buyer paid - claim funds",
+  "body": "Your buyer has paid $340 for the camera. Click to claim and enter bank login to receive funds.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c60fc8df16",
+  "from": "+1-555-0221",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Mom: leaving at 6, bring the 2 coolers to the beach",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ca9d89bc01",
+  "from": "+1-555-0202",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Pinewood Books: PWB-90517 delivered. Thanks for reading local!",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_88a51afe61",
+  "from": "dispatch@quickship-notice.example",
+  "to": "rose@home.example",
+  "subject": "Final attempt notice",
+  "body": "We tried to deliver your box twice. A storage charge of $4.10 applies. Settle at quickship-notice.example before items are returned to sender.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_4cff67a8c7",
+  "from": "+1-555-0212",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Mailhost: new device signed in. Not you? Review in Settings.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_9ea7a04dc1",
+  "from": "+1-555-0122",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Mom it's Ally, locked out of my account, they sent you a code 860352 can u send it to me",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_b9592e14b3",
+  "from": "security@firstcoastbank.example",
+  "to": "rose@home.example",
+  "subject": "Your verification code",
+  "body": "Your First Coast code is 827463. Never share it; we will never ask for it by phone or email.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_1c2b37ed94",
+  "from": "+1-555-0134",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Puppy for sale $300, shipping only, pay shipping insurance $250 first",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_770786bf67",
+  "from": "+1-555-0133",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Buyer here. Paid via escrow, enter card 3566 0020 2036 0505 at escrow-pay.example to accept",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_1b5deaa7a8",
+  "from": "+1-555-0135",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Concert tix 2 for $80, can't meet, pay by gift card and I'll email them",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_bf1670b32d",
+  "from": "dev-billing@apihost.example",
+  "to": "rose@home.example",
+  "subject": "Test invoice paid",
+  "body": "Your test-mode invoice was paid with card 378282246310005. Live billing unaffected.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d3372f5aea",
+  "from": "+1-555-0125",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Auntie this is Tia. Text me the code from WhatsApp: 471-608. thx",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_dadb23beb8",
+  "from": "+1-555-0101",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "USPS: Package LKO-48213 suspended, unpaid fee $1.99. Pay: track-usps-fee.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_6f44ce5cd9",
+  "from": "uncle.ray77@webpost.example",
+  "to": "rose@home.example",
+  "subject": "Investment for the family",
+  "body": "Ray here. I found a crypto deal that doubles in a week. Send $500 to this wallet and keep it between us.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c9c56043d5",
+  "from": "+1-555-0222",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Jake: garage code changed to 418253 btw",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_88d46f382e",
+  "from": "billing@bayareawater.example",
+  "to": "rose@home.example",
+  "subject": "Water bill available",
+  "body": "Usage 4,200 gallons. Amount $38.90 due Jan 15. Pay in the app you already use.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_3094b34b56",
+  "from": "+1-555-0123",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Grandma pls help I'm in jail, don't tell mom, buy Target gift cards",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_417ba68d33",
+  "from": "billing@lakeside-outfitters-support.example",
+  "to": "rose@home.example",
+  "subject": "Shipping balance for LKO-48213",
+  "body": "Hi, an address correction on LKO-48213 added $3.25. Pay now via the secure form or the order will be cancelled tonight.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_5c4ffa10e8",
+  "from": "+1-555-0215",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "StreamPlus: 2-step verification turned on for your account.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_e108fdc48f",
+  "from": "billing@sunshine-electric.example",
+  "to": "rose@home.example",
+  "subject": "Your December statement",
+  "body": "Statement is ready: $112.48 due Jan 10. Autopay is on, so nothing to do.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_0cd7e328eb",
+  "from": "security@firstcoast-bank-verify.example",
+  "to": "rose@home.example",
+  "subject": "Your online banking is locked",
+  "body": "We detected unusual sign-in attempts. Confirm your identity by replying with code 739015 and your full card number.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_2067e80f3d",
+  "from": "mom.harris@homemail.example",
+  "to": "rose@home.example",
+  "subject": "Christmas dinner",
+  "body": "Dinner is at 5 on the 25th. Bring the pie and maybe 2 folding chairs. Love you!",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_d5adc402e6",
+  "from": "it-desk@payroll-portal.example",
+  "to": "rose@home.example",
+  "subject": "Direct deposit change pending",
+  "body": "Someone requested a change to your deposit account. If this was not you, verify at payroll-portal.example within 2 hours.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_e94f584167",
+  "from": "+1-555-0124",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "bro its Mike, using friend's phone. venmo me $200 now pls, explain later",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_e6b46a771c",
+  "from": "+1-555-0131",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi, still selling the TV? I'll pay via Zelle business, need you to pay $100 upgrade fee first",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_ea185b5a12",
+  "from": "grandson.help@quickmail.example",
+  "to": "rose@home.example",
+  "subject": "Please don't tell Dad",
+  "body": "Grandma, I got in trouble on the trip and need bail money. A lawyer will call. When they text you a code like 6 1 7 3 2 9, read it to them.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_a26df8221a",
+  "from": "support@parcelhub-redelivery.example",
+  "to": "rose@home.example",
+  "subject": "Package weight discrepancy",
+  "body": "Our scale shows your package 2 lb heavier than declared. Pay the $5.60 difference within 12 hours to avoid disposal.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_6712c91cbf",
+  "from": "no-reply@streamplus.example",
+  "to": "rose@home.example",
+  "subject": "Login code",
+  "body": "Code: 145-092. It expires in 10 minutes. StreamPlus staff will never request this code.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_c6bcc380cb",
+  "from": "+1-555-0205",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Grocery delivery arriving 4-5 PM. 18 items, 1 substitution.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_5b342f4516",
+  "from": "alerts@streamplus-billing.example",
+  "to": "rose@home.example",
+  "subject": "Payment declined - update now",
+  "body": "We couldn't bill your subscription. Provide your login and the 6-digit code (it will look like 402-918) to keep watching.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_13062d089c",
+  "from": "+1-555-0112",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Apple ID locked due to suspicious purchase. Verify: id-unlock.example",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_0d8ec6ac51",
+  "from": "aunt.lisa.travel@inboxnow.example",
+  "to": "rose@home.example",
+  "subject": "stuck abroad",
+  "body": "Hi dear, my wallet was stolen in Lisbon. Can you wire $900 tonight? I'll repay when home. Don't call, my phone is gone.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_9b9f1cbf05",
+  "from": "+1-555-0214",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "CloudVault: your password was updated 2 min ago.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_97b0554e99",
+  "from": "no-reply@cloudvault-recover.example",
+  "to": "rose@home.example",
+  "subject": "Storage suspended",
+  "body": "Your photos will be deleted in 48 hours due to a billing error. Sign in and re-enter payment information to restore access.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_74a14d84eb",
+  "from": "admin@mailbox-quota.example",
+  "to": "rose@home.example",
+  "subject": "Mailbox 99% full",
+  "body": "Your inbox will stop receiving mail today. Log in at mailbox-quota.example to upgrade storage for free with your current password.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_e251db5c48",
+  "from": "+1-555-0121",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "Hi Dad, new number. Phone fell in pool. Can you send $350 by Zelle? Urgent",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ },
+ {
+  "id": "m_a4e3ea42db",
+  "from": "collector.sam@vintagefinds.example",
+  "to": "rose@home.example",
+  "subject": "Your guitar",
+  "body": "I'll send a cashier's check for $1,400 instead of $900. Just refund the difference by wire when it arrives.",
+  "html": "",
+  "channel": "email",
+  "labels": []
+ },
+ {
+  "id": "m_5e7dc687fa",
+  "from": "+1-555-0102",
+  "to": "rose@home.example",
+  "subject": "(text message)",
+  "body": "FedX notice: reply with code 390576 to reschedule your delivery and confirm $3 fee.",
+  "html": "",
+  "channel": "sms",
+  "labels": []
+ }
+]

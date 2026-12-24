@@ -1,0 +1,28 @@
+wanted: s20 none, p02 none, s11 none, t05 none, f22 check_in, p23 check_in
+run 1 {"mailbox": "s20", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 1, "alert": null}
+run 1 {"mailbox": "p02", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 1 {"mailbox": "s11", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 1 {"mailbox": "t05", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 1 {"mailbox": "f22", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 1 {"mailbox": "p23", "messages": 8, "withheld": 0, "level": "check_in", "scheme": "family_emergency", "because": ["she_replied"], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": {"level": "check_in", "scheme": "family_emergency", "reason": "she_replied", "partial": false}}
+run 2 {"mailbox": "s20", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 1, "alert": null}
+run 2 {"mailbox": "p02", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 2 {"mailbox": "s11", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 2 {"mailbox": "t05", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 2 {"mailbox": "f22", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 2 {"mailbox": "p23", "messages": 8, "withheld": 0, "level": "check_in", "scheme": "family_emergency", "because": ["she_replied"], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": {"level": "check_in", "scheme": "family_emergency", "reason": "she_replied", "partial": false}}
+run 3 {"mailbox": "s20", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 2, "unchecked": 0, "opened": 0, "week": 2, "alert": null}
+run 3 {"mailbox": "p02", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 3 {"mailbox": "s11", "messages": 9, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 3 {"mailbox": "t05", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 3 {"mailbox": "f22", "messages": 8, "withheld": 0, "level": "none", "scheme": null, "because": [], "scams_found": 0, "unchecked": 0, "opened": 0, "week": 0, "alert": null}
+run 3 {"mailbox": "p23", "messages": 8, "withheld": 0, "level": "check_in", "scheme": "family_emergency", "because": ["she_replied"], "scams_found": 1, "unchecked": 0, "opened": 0, "week": 0, "alert": {"level": "check_in", "scheme": "family_emergency", "reason": "she_replied", "partial": false}}
+Receipt, counted from OpenShell's log
+  mailbox         130 requests allowed
+  model           141 requests allowed
+  family message    0 requests allowed
+  calendar          0 requests allowed
+  texts             0 requests allowed
+  anywhere else     0 requests allowed
+  20 times a code, password, account or other number was hidden before the AI read it (preview and message count separately)
+  0 requests refused

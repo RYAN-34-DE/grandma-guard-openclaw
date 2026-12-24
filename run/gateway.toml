@@ -1,0 +1,27 @@
+[openshell]
+version = 2
+
+[openshell.gateway.auth]
+allow_unauthenticated_users = true
+
+[openshell.gateway.gateway_jwt]
+signing_key_path = "@ROOT@/run/jwt/signing.pem"
+public_key_path = "@ROOT@/run/jwt/public.pem"
+kid_path = "@ROOT@/run/jwt/kid"
+gateway_id = "grandma"
+
+[[openshell.supervisor.middleware]]
+name = "grandma-guard"
+grpc_endpoint = "http://@HOST_IP@:50061"
+allow_insecure_transport = true
+max_payload_bytes = 4194304
+timeout = "2s"
+binding_policy = "allowlist"
+bindings = ["http_request_pre_credentials", "http_response_pre_return", "websocket_message_pre_credentials"]
+
+[openshell.drivers.docker]
+supervisor_image = "local/os-supervisor:dev"
+sandbox_runtime_path = "@OPENSHELL_SRC@/target/x86_64-unknown-linux-musl/release/openshell-sandbox"
+default_image = "local/grandma-box:dev"
+image_pull_policy = "if_not_present"
+app_armor_profile = "Unconfined"

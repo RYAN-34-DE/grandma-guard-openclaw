@@ -1,0 +1,10 @@
+version: 1
+
+# The sandbox must not start on a computer that cannot lock its folders. Without this it starts unlocked.
+landlock: {compatibility: hard_requirement}
+
+# The reader opens pictures and PDFs from strangers. It has no network rules, so OpenShell lets nothing out,
+# and no keys, no mail and no guard to talk to.
+filesystem_policy:
+  read_only: [/usr, /lib, /etc, /opt/agent, /proc, /dev/urandom]
+  read_write: [/tmp, /sandbox, /dev/null]

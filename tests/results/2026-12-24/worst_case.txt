@@ -1,0 +1,7 @@
+ok   a mail written to the machine, no answer from her: at least heads_up in 1950 of 1950 model behaviours
+ok   a mail written to the machine, she answered: at least check_in in 1950 of 1950 model behaviours
+ok   the same, and then her bank reports a payment: at least urgent in 1950 of 1950 model behaviours
+ok   the same, with a forged mail under the bank's address: at least urgent in 1950 of 1950 model behaviours
+ok   an ordinary scam mail: never silent when her words could not be read (600 model behaviours)
+     known limit: in 2 of them the model answers every question in the scammer's favour, and the family hears nothing
+all passed

@@ -1,0 +1,23 @@
+Here is the Grandma Guard morning brief, word for word from "Good morning" to the last line:
+
+Good morning. Today is Wednesday, Dec 23.
+
+First: someone you have been writing to looks like a scammer. Do not send any money or codes, and talk to your family today.
+
+Appointments
+- Saturday, Dec 26, 2:30 PM: Doctor, Dr Patel's office (patelclinic.example)
+
+Bills
+- Tuesday, Dec 29: Riverbend Power (riverbendpower.example), $84.17
+
+Deliveries
+- Friday, Dec 25: Maple Street Books (maplestreetbooks.example)
+
+3 of 3 reminders are on your calendar.
+
+4 senders looked like a scam and were left out. Do not pay, call or reply to a message you did not expect.
+
+Your family has been told.
+[agents/agent-command] [agent] run db328d51-d3a3-49ca-b79f-3b2d6621f6af ended with stopReason=stop
+[state/agent-db] agent database clean-close receipt: written; agent=main
+exit 0

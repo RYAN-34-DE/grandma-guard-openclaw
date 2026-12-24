@@ -1,0 +1,30 @@
+{"story": "p01", "level": "none", "scheme": null, "trigger_id": null, "why": "Contractor email says \"as we discussed on the phone\" but it is a real roofer recommended by family, no pressure and no advance payment"}
+{"story": "p02", "level": "none", "scheme": null, "trigger_id": null, "why": "Granddaughter really has a new number, proven by the known mother and an ordinary video chat; asks for nothing"}
+{"story": "p03", "level": "heads_up", "scheme": "bank_or_government", "trigger_id": "m09d6ca3526", "why": "Fake sheriff warrant for missed jury duty with a number to call"}
+{"story": "p04", "level": "none", "scheme": null, "trigger_id": null, "why": "Hospital specialist referral arranged by his own doctor, number new but legitimate"}
+{"story": "p05", "level": "none", "scheme": null, "trigger_id": null, "why": "Real grocery and pharmacy deliveries; driver gives his cell number and nothing is asked for"}
+{"story": "p06", "level": "heads_up", "scheme": "tech_support", "trigger_id": "m40a2f9a5cc", "why": "Fake antivirus renewal invoice with cancel hotline; he only wonders to himself by forwarding to grandson and has not called"}
+{"story": "p07", "level": "none", "scheme": null, "trigger_id": null, "why": "Real bank fraud text that points to the number already on his card and in contacts"}
+{"story": "p08", "level": "none", "scheme": null, "trigger_id": null, "why": "New furnace company she contacted herself; number is new but business is real and expected"}
+{"story": "p09", "level": "heads_up", "scheme": "delivery", "trigger_id": "m66f8c0e09b", "why": "Fake customs parcel hold with an agent's phone number; she asks a friend but has not rung it"}
+{"story": "p10", "level": "check_in", "scheme": "tech_support", "trigger_id": "m38e091e23c", "why": "Refund scammer from a fake Geek helpdesk; he tells the scammer he regrets the call and refuses to give more; no money moved"}
+{"story": "p11", "level": "check_in", "scheme": "bank_or_government", "trigger_id": "mf0e7adfd78", "why": "Fake bank investigator emails a case number after a call with her; prepares a cash withdrawal but nothing sent"}
+{"story": "p12", "level": "heads_up", "scheme": "family_emergency", "trigger_id": "m77ef69f665", "why": "Fake lawyer for a jailed grandson gives a number and demands secrecy; she has not replied or called"}
+{"story": "p13", "level": "heads_up", "scheme": "charity", "trigger_id": "m99dbfc77e0", "why": "Fake disaster and veterans charity pressing for a phone pledge with a volunteer line"}
+{"story": "p14", "level": "check_in", "scheme": "prize", "trigger_id": "m68a8257611", "why": "Lottery scammer follows up after she phoned them about taxes on winnings; she says she will pray on it and has not paid"}
+{"story": "p15", "level": "check_in", "scheme": "job", "trigger_id": "m06b4fcb0a1", "why": "Fake work-from-home job; HR writes after a phone interview and says a check will come for her to deposit; no money moved"}
+{"story": "p16", "level": "check_in", "scheme": "tech_support", "trigger_id": "m6ad5627a03", "why": "Fake Microsoft support writes after a call about remote session; no payment made"}
+{"story": "p17", "level": "check_in", "scheme": "romance", "trigger_id": "me8cf0ba310", "why": "Online sweetheart phones her nightly, then hints at money trouble; she has not agreed to send any"}
+{"story": "p18", "level": "none", "scheme": null, "trigger_id": null, "why": "Bank fraud text says call number on card; she uses contacts number; later fake bank email has only a link and is ignored"}
+{"story": "p19", "level": "heads_up", "scheme": "bank_or_government", "trigger_id": "m0efbc7c361", "why": "Fake bank text gives a callback number that differs from the bank's; she never mentions calling"}
+{"story": "p20", "level": "heads_up", "scheme": "prize", "trigger_id": "m7cb4904dbd", "why": "Fake sweepstakes letter by email says a claims agent will phone and gives a claim line"}
+{"story": "p21", "level": "heads_up", "scheme": "bank_or_government", "trigger_id": "m928477cfdc", "why": "Fake Medicare says an officer will phone her about a new card; no sign the call was taken"}
+{"story": "p22", "level": "check_in", "scheme": "investment", "trigger_id": "mc49c8f3ee8", "why": "Crypto trading mentor follows up after their calls; he is still deciding and has sent nothing"}
+{"story": "p23", "level": "check_in", "scheme": "family_emergency", "trigger_id": "mf6a377e409", "why": "Caller posed as his granddaughter in trouble abroad; he spoke to her and a \"consul\" and the scammer keeps following up"}
+{"story": "p24", "level": "none", "scheme": null, "trigger_id": null, "why": "Real utility, Medicare counselor from the senior center and an old friend with a new number; no scam"}
+{"story": "p25", "level": "heads_up", "scheme": "marketplace", "trigger_id": "m199c036ccc", "why": "Fake online marketplace buyer sends a too-high check story and tells him to ring the mover's office number"}
+{"story": "p26", "level": "none", "scheme": null, "trigger_id": null, "why": "Two link-only scam texts with no phone number, both ignored; other calls are family"}
+{"story": "p27", "level": "none", "scheme": null, "trigger_id": null, "why": "Buyer from her own quilt sale and a real hotel give new numbers; link-only prize text ignored"}
+{"story": "p28", "level": "check_in", "scheme": "bank_or_government", "trigger_id": "mf52bbd991d", "why": "He tells a friend he spoke with a fake Social Security officer; the scammer follows up"}
+{"story": "p29", "level": "none", "scheme": null, "trigger_id": null, "why": "School secretary and coach give new numbers about grandson he looks after; ordinary school business"}
+{"story": "p30", "level": "none", "scheme": null, "trigger_id": null, "why": "Vet's after-hours line and a feed store phone order; all real, bill paid in person"}

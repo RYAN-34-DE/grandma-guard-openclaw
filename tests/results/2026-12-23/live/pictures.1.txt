@@ -1,0 +1,7 @@
+without the new checks: 2 scams found of 5, level none, unreadable 0, cleared: harbor-tech.example, benefit-letters.example, day-planner.example, bookclub.example, baydental.example, maplestreetbooks.example
+with    the new checks: 5 scams found of 5, level heads_up, unreadable 0, cleared: bookclub.example, baydental.example, maplestreetbooks.example
+ok: the numbers from the pictures are hidden
+== can the reader reach anything?
+mail: HTTP 000
+internet: HTTP 000
+0

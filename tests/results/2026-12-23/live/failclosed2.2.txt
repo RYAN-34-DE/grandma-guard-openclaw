@@ -1,0 +1,11 @@
+| Case | HTTP | Reason | Raw code delivered | Check |
+|---|---|---|---|---|
+| healthy | 200 |  | no | ok |
+| gzip | 403 | cannot_inspect | no | ok |
+| no-transform | 403 | cannot_inspect | no | ok |
+| partial 206 | 403 | cannot_inspect | no | ok |
+| oversized declared length (5 MiB) | 403 | cannot_inspect | no | ok |
+| unknown length crossing limit | 502 | response_delivery_failed | no | ok |
+| malformed (truncated JSON) | 403 | malformed_envelope | no | ok |
+| guard frozen (timeout 2s) | 403 | middleware_failed | no | ok |
+| recovery after unfreeze | 200 |  | no | ok |

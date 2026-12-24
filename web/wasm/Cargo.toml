@@ -1,0 +1,24 @@
+[workspace]
+
+[package]
+name = "guard-web"
+description = "Grandma Guard's own hiding code, built for the browser page in web/"
+version = "0.0.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+regex = "1"
+serde_json = "1"
+base64 = "0.22"
+prost-types = "0.14"
+openshell-core = { path = "stub" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

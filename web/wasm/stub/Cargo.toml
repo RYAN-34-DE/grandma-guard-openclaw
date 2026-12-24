@@ -1,0 +1,6 @@
+[package]
+name = "openshell-core"
+version = "0.0.0"
+edition = "2024"
+publish = false
+# Stand-in for the one OpenShell type the guard's text code names, so the same source files build for the browser.
